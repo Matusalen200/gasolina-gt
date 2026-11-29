@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T20:52+00:00",
+  "actualizado": "2026-11-29T21:15+00:00",
   "nuevas": 40,
   "balance_7d": {
     "ALZA": 15,
@@ -7,6 +7,28 @@
     "NEUTRAL": 27
   },
   "noticias": [
+    {
+      "id": "ac3f41f76105",
+      "titulo": "Falklands Oil Boom Reignites Tensions Between Britain and Argentina",
+      "fuente": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Energy-General/Falklands-Oil-Boom-Reignites-Tensions-Between-Britain-and-Argentina.html",
+      "fecha": "2026-11-29T20:00+00:00",
+      "idioma": "en",
+      "etiqueta": "ALZA",
+      "razon": "El titular apunta a precios más altos.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "7b88d2938801",
+      "titulo": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+      "fecha": "2026-11-29T19:13+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
     {
       "id": "6ab142b23adc",
       "titulo": "Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign",
@@ -533,28 +555,6 @@
       "idioma": "en",
       "etiqueta": "NEUTRAL",
       "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "fdfafd601a87",
-      "titulo": "Aramco Opens $7 Billion Petrochemical Complex in South Korea",
-      "fuente": "OilPrice.com",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Aramco-Opens-7-Billion-Petrochemical-Complex-in-South-Korea.html",
-      "fecha": "2026-11-25T16:31+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "dac44802532f",
-      "titulo": "Oil Inventories Continue to Rise in the US",
-      "fuente": "OilPrice.com",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Inventories-Continue-to-Rise-in-the-US.html",
-      "fecha": "2026-11-25T15:42+00:00",
-      "idioma": "en",
-      "etiqueta": "ALZA",
-      "razon": "El titular apunta a precios más altos.",
       "clasificado_por": "reglas"
     }
   ]
