@@ -1,27 +1,28 @@
 {
-  "actualizado": "2026-11-29T21:15",
+  "actualizado": "2026-12-01T03:40",
   "fuente": "MEM (página oficial)",
   "origen": "https://mem.gob.gt/que-hacemos/hidrocarburos/comercializacion-downstream/precios-combustible-nacionales/",
-  "fecha_monitoreo": "2026-11-23",
+  "fecha_monitoreo": "2026-11-30",
   "correlativo": null,
   "tipo_cambio": 7.663,
   "autoservicio": {
-    "fecha_anterior": "2026-11-16",
-    "fecha": "2026-11-23",
-    "superior": 30.12,
-    "regular": 27.64,
-    "diesel": 38.82
+    "fecha_anterior": "2026-11-23",
+    "fecha": "2026-11-30",
+    "superior": 28.73,
+    "regular": 26.22,
+    "diesel": 36.75
   },
   "servicio_completo": {
-    "fecha_anterior": "2026-11-16",
-    "fecha": "2026-11-23",
-    "superior": 31.14,
-    "regular": 28.61,
-    "diesel": 39.85
+    "fecha_anterior": "2026-11-23",
+    "fecha": "2026-11-30",
+    "superior": 29.76,
+    "regular": 27.27,
+    "diesel": 37.79,
+    "kerosene": 58.0
   },
   "cambio_semanal": {
-    "superior": -1.35,
-    "regular": -1.32,
-    "diesel": -1.24
+    "superior": -1.39,
+    "regular": -1.42,
+    "diesel": -2.07
   }
 }
