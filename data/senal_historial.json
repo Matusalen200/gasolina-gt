@@ -425,5 +425,12 @@
     "tendencia": "alza",
     "veredicto": "Llena HOY",
     "cambio_estimado_q": 0.45
+  },
+  {
+    "fecha": "2026-12-02",
+    "puntaje": 78,
+    "tendencia": "alza",
+    "veredicto": "Llena HOY",
+    "cambio_estimado_q": 0.9
   }
 ]

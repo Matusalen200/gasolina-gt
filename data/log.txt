@@ -1,36 +1,3 @@
-2026-10-26 17:08 [INFO] --- noticias ---
-2026-10-26 17:08 [INFO] RSS: 228 notas relevantes en 8 fuentes
-2026-10-26 17:08 [INFO] Noticias: 40 nuevas, 50 guardadas, balance 7d {'ALZA': 12, 'BAJA': 6, 'NEUTRAL': 32}
-2026-10-26 17:08 [INFO] --- senal ---
-2026-10-26 17:08 [INFO] Señal: 🔴 Llena HOY (puntaje +29) · Porque la gasolina en Estados Unidos casi no se movió esta semana y las noticias hablan de subidas.
-2026-10-26 17:08 [INFO] --- telegram ---
-2026-10-26 17:08 [WARN] Hay 9 cambios de precio por confirmar, pero falta TELEGRAM_ADMIN_ID para avisarte. Míralos con /pendientes.
-2026-10-26 17:08 [INFO] Telegram: 0 mensajes respondidos, publicado=False
-2026-10-26 17:08 [INFO] Fin corrida
-2026-10-27 10:27 [INFO] Redes: facebook=publicado
-2026-10-27 10:27 [WARN] Cambio radical en regular: 42.58 → 34.89 (-7.69). Lo dice solo TV Azteca. Queda pendiente de tu confirmación.
-2026-10-27 10:27 [INFO] Cambios radicales aprobados: 1
-2026-10-27 10:27 [INFO] Cambio radical en regular (42.58 → 34.85) aprobado solo: lo confirman 3 fuentes
-2026-10-27 10:27 [INFO] Inicio corrida 2026-10-27 10:27 GT
-2026-10-27 10:27 [INFO] --- mem ---
-2026-10-27 10:27 [INFO] Listado MEM leído directo: 2 informes
-2026-10-27 10:27 [INFO] Tabla HTML del MEM leída: monitoreo 2026-10-26
-2026-10-27 10:27 [WARN] https://mem.gob.gt/wp-content/uploads/2026/10/INFORME-EJECUTIVO-DE-PRECIOS-DE-LOS-COMBUSTIBLES-2026-10-26-1.pdf: PDF leído pero sin datos reconocibles
-2026-10-27 10:27 [WARN] https://mem.gob.gt/wp-content/uploads/2026/10/Informe-de-precios-de-combustible-a-nivel-nacional-2026-10-21.pdf: PDF leído pero sin datos reconocibles
-2026-10-27 10:27 [WARN] MEM sin datos nuevos; se conserva el último bueno (2026-10-26)
-2026-10-27 10:27 [INFO] --- hoy ---
-2026-10-27 10:27 [WARN] Feed Guatemala.com: HTTP 404
-2026-10-27 10:27 [INFO] Departamentos de hoy: estimados (22), más barato Guatemala
-2026-10-27 10:27 [INFO] Precio hoy: 0 observaciones nuevas de 4 artículos · regular 31.69 (2026-10-25)
-2026-10-27 10:27 [INFO] --- estaciones ---
-2026-10-27 10:28 [WARN] Feed Guatemala.com: HTTP 404
-2026-10-27 10:28 [INFO] Gasolineras: 15 estaciones del 2026-09-07 (TV Azteca Guatemala); la más barata es Texaco Pesa Tivoli zona 9 a Q40.05 la normal
-2026-10-27 10:28 [INFO] --- mapa ---
-2026-10-27 10:28 [INFO] Mapa: reuso las 1135 gasolineras que ya tenía (se rebajan cada 7 días)
-2026-10-27 10:28 [WARN] Mapa: la lista de gasolineras del MEM tiene 50 días; no se muestran esos precios para no engañar. Se usa el de referencia de cada departamento.
-2026-10-27 10:28 [INFO] Mapa: 1135 gasolineras en 22 departamentos, 0 con precio real del MEM
-2026-10-27 10:28 [INFO] --- mercado ---
-2026-10-27 10:28 [INFO] Mercado: RBOB 3.0831 (1.7% 7d), WTI 100.07, USD/GTQ 7.6395 · 3/3 símbolos
 2026-10-27 10:28 [INFO] --- noticias ---
 2026-10-27 10:28 [INFO] RSS: 227 notas relevantes en 8 fuentes
 2026-10-27 10:28 [INFO] Noticias: 40 nuevas, 50 guardadas, balance 7d {'ALZA': 11, 'BAJA': 7, 'NEUTRAL': 32}
@@ -1998,3 +1965,36 @@
 2026-11-30 21:40 [WARN] Hay 16 cambios de precio por confirmar, pero falta TELEGRAM_ADMIN_ID para avisarte. Míralos con /pendientes.
 2026-11-30 21:40 [INFO] Telegram: 0 mensajes respondidos, publicado=False
 2026-11-30 21:40 [INFO] Fin corrida
+2026-12-02 02:49 [INFO] Redes: facebook=publicado
+2026-12-02 02:49 [WARN] Cambio radical en regular: 42.58 → 34.89 (-7.69). Lo dice solo TV Azteca. Queda pendiente de tu confirmación.
+2026-12-02 02:49 [INFO] Cambios radicales aprobados: 1
+2026-12-02 02:49 [INFO] Cambio radical en regular (42.58 → 34.85) aprobado solo: lo confirman 3 fuentes
+2026-12-02 02:49 [INFO] Inicio corrida 2026-12-02 02:49 GT
+2026-12-02 02:49 [INFO] --- mem ---
+2026-12-02 02:49 [INFO] Listado MEM leído directo: 2 informes
+2026-12-02 02:49 [INFO] Tabla HTML del MEM leída: monitoreo 2026-11-30
+2026-12-02 02:49 [WARN] https://mem.gob.gt/wp-content/uploads/2026/11/INFORME-EJECUTIVO-DE-PRECIOS-DE-LOS-COMBUSTIBLES-2026-11-30.pdf: PDF leído pero sin datos reconocibles
+2026-12-02 02:49 [WARN] https://mem.gob.gt/wp-content/uploads/2026/11/Informe-de-precios-de-combustible-a-nivel-nacional-2026-11-23.pdf: PDF leído pero sin datos reconocibles
+2026-12-02 02:49 [WARN] MEM sin datos nuevos; se conserva el último bueno (2026-11-30)
+2026-12-02 02:49 [INFO] --- hoy ---
+2026-12-02 02:49 [WARN] Feed Guatemala.com: HTTP 404
+2026-12-02 02:49 [INFO] Departamentos de hoy: estimados (22), más barato Guatemala
+2026-12-02 02:49 [INFO] Precio hoy: 0 observaciones nuevas de 20 artículos · regular 25.99 (2026-11-30)
+2026-12-02 02:49 [INFO] --- estaciones ---
+2026-12-02 02:49 [WARN] Feed Guatemala.com: HTTP 404
+2026-12-02 02:49 [INFO] Gasolineras: 15 estaciones del 2026-09-07 (TV Azteca Guatemala); la más barata es Texaco Pesa Tivoli zona 9 a Q40.05 la normal
+2026-12-02 02:49 [INFO] --- mapa ---
+2026-12-02 02:49 [INFO] Mapa: reuso las 1135 gasolineras que ya tenía (se rebajan cada 7 días)
+2026-12-02 02:49 [WARN] Mapa: la lista de gasolineras del MEM tiene 86 días; no se muestran esos precios para no engañar. Se usa el de referencia de cada departamento.
+2026-12-02 02:49 [INFO] Mapa: 1135 gasolineras en 22 departamentos, 0 con precio real del MEM
+2026-12-02 02:49 [INFO] --- mercado ---
+2026-12-02 02:49 [INFO] Mercado: RBOB 2.5655 (5.66% 7d), WTI 87.48, USD/GTQ 7.649 · 3/3 símbolos
+2026-12-02 02:49 [INFO] --- noticias ---
+2026-12-02 02:49 [INFO] RSS: 213 notas relevantes en 8 fuentes
+2026-12-02 02:49 [INFO] Noticias: 40 nuevas, 50 guardadas, balance 7d {'ALZA': 12, 'BAJA': 4, 'NEUTRAL': 34}
+2026-12-02 02:49 [INFO] --- senal ---
+2026-12-02 02:49 [INFO] Señal: 🔴 Llena HOY (puntaje +78) · Porque la gasolina en Estados Unidos subió bastante esta semana y las noticias hablan de subidas.
+2026-12-02 02:49 [INFO] --- telegram ---
+2026-12-02 02:49 [WARN] Hay 16 cambios de precio por confirmar, pero falta TELEGRAM_ADMIN_ID para avisarte. Míralos con /pendientes.
+2026-12-02 02:49 [INFO] Telegram: 0 mensajes respondidos, publicado=False
+2026-12-02 02:49 [INFO] Fin corrida
