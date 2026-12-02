@@ -1,12 +1,23 @@
 {
-  "actualizado": "2026-12-02T08:49+00:00",
+  "actualizado": "2026-12-02T11:40+00:00",
   "nuevas": 40,
   "balance_7d": {
     "ALZA": 12,
-    "BAJA": 4,
-    "NEUTRAL": 34
+    "BAJA": 5,
+    "NEUTRAL": 33
   },
   "noticias": [
+    {
+      "id": "6e556cd5f8a8",
+      "titulo": "EXCLUSIVE: Russian gasoline output falls 24% in November as drone attacks hit refineries, sources say",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNejVheVI5ZEdYZU4zQ2VlOFhuMFp3WjFmX0ZsQTFHZm81V2hZMmVPSDBzNkNNVTJZSUROclhVcVA2YlBLaU1xUzdtMGQ0WURGX21NalB5d3Q1cjZCNnU0RWdwQVBZOGRPZlkwY0Nyb0VLczVPejF4VXhtNE9FcGxFVnF6d1RKTGp2a0ZnYWFVNmFaUkdqeGtrMFQ1VGprSnhpM2VTUFgtOHlKOW9lWmRidTZ4NmlXemQ5ekN5UzluUThPeEE4LWNnOU5R?oc=5",
+      "fecha": "2026-12-02T09:33+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
     {
       "id": "0bac26daa684",
       "titulo": "Kenya Launches Oil Production After Nearly 15 Years of Waiting",
@@ -35,6 +46,17 @@
       "fuente": "Reuters (vía Google News)",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc3otQzhOVThHVFhGNk5Ya1o4blJ5UWlQeGZ2bzFZNmRWTWRqdkhGWGtFU01FMlBLM0Y3cnVVeV9aUDBzUm1aQldzUzF3bk5CUTNZSTF3MUh6dU9vOHlFS0twRV9oXzdMblFvSjluOWFOSjN2LU1EQnN1VjVTbW1fSHhzcXBoT2IyeURSeDFYZ1FHQzctMXMyVVNBNElPckdTdFhVaC15TjRNMmRaRkRoQ1BYRzlMZw?oc=5",
       "fecha": "2026-12-02T03:05+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "0368ce9096e1",
+      "titulo": "Rupee hits near two-week low on index rebalancing outflows, oil firms return",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdW0zNGM1MGdNT3Q1UjdydkxhYU5xc1VJUk9LbU0xRWozeE9kYlVqUXBGekp6NTZNenFuRzRsY0x6YzhpSV9NSHd6MzFxeFI5YmN3bXRYQWF0YzZWUHFuel9LYWxSUUlReDcwZS13YzI5VVJQYVg4ajlVWEtKaVMyU004cFFkcmVOT2JQODR1aktIbkQ3bGg0a3ZnS0FHdjgxeHpjanN0cEdFTmhqbVZDRXRoN0RiajA?oc=5",
+      "fecha": "2026-12-02T02:46+00:00",
       "idioma": "en",
       "etiqueta": "NEUTRAL",
       "razon": "Sin efecto claro en el precio local.",
@@ -145,6 +167,28 @@
       "fuente": "OilPrice.com",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Asks-Oil-Majors-For-More-Despite-OPEC-Fight.html",
       "fecha": "2026-12-01T17:30+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "95df3f52f8d9",
+      "titulo": "Guatemala amplía la exención de impuestos a los combustibles hasta el 30 de junio de 2027",
+      "fuente": "Prensa Libre",
+      "url": "https://www.prensalibre.com/economia/guatemala-amplia-la-exencion-de-impuestos-a-los-combustibles-hasta-el-30-de-junio-de-2027-breaking/",
+      "fecha": "2026-12-01T17:24+00:00",
+      "idioma": "es",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "526f03ca1368",
+      "titulo": "Dangote Refinery prioritises jet fuel as demand stays strong, CEO says",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNejNOTGVvaGJZZVU0Zk9sQVRwV0l5eS1ZQ1JfbG1ER0pYaXI2a2Iwb052dGFDYVJNZjNFNXVoWUxmbFRMR3pfQWlteld4Q1VYN3ZNVFlHQ191X0dDbUFwa1gtd2xKQkFYMFFTMG84VTVKbFRteDBPWnlNeTdJWndsV3FiY254OWhpRUNtMnBQVEpIeXRhRUU5ODhpQk10TFhHNWF3ZFJoWENfWXlsbXQzdkp6anR6alFPOWc?oc=5",
+      "fecha": "2026-12-01T15:17+00:00",
       "idioma": "en",
       "etiqueta": "NEUTRAL",
       "razon": "Sin efecto claro en el precio local.",
@@ -503,58 +547,14 @@
       "clasificado_por": "reglas"
     },
     {
-      "id": "3960fec7f3f3",
-      "titulo": "Niger to fine Chinese oil firms and reclaim fields, citing lack of progress",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMFp4Xzhua2ViZ0Y4N3hWeXlmMjB4NjF5LUJvNEZwVmFmVjFCdDhMNVFEekZMMnVTR2pWak5JYURwYktGUHFpM20wZDJYUUJMbkQ4QTZFTG5RczZqTTlacXo5emVIem5LSWhLdEZ0dml0M1ZCRmFSa2RXdC02aFdZRGQzMHlLM0dwR0JibVJ0UDlCb0FraFVSWG9HZ18xZ0F1aEFsd1NWbzRQWHlYZnk3aHhGWVZMOXc?oc=5",
-      "fecha": "2026-11-30T12:37+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "e6a023d555de",
-      "titulo": "Russia pledges to import more fuel as shortages worsen",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUHZDcG8tOVVXRk9aTi1EazEwNkJONmRuQTh5UnlQdnczbXFrc1BsZUY4N0ZLNTM4RWFjNldpSmxFTWhidmQ3MHgwX2lqZGpwaVI3UF9zRUFZQ01yVmc5MFNuWmZyQnJ4MlREUkJpM1l6QVdfTmpENVpPekpVeC1lZVpOZDdWaHRTT2ZBUllaWU91Mi1lc05tYlhaRi11ZENCdlE?oc=5",
-      "fecha": "2026-11-30T12:16+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "fc8a904fc0c4",
-      "titulo": "Iraq's SOMO delays some Basra crude loading to December from November due to over-allocation",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcnVLRDRpNGRkR3BKTFJfbktuNUhzSHJXYlYwcFlwOURzUTJQczJleFAyZlB4RnBoanUwdENDVmQ2dDlJWTMzTUtFel9YeGdvdjY0RzIwUEZGRDJlV19KcThHT1Z2UjZ2Ui11am1BdjBTT05JbHNBeGRIYXZQb0NRQlVTLXBLbENwN2J3azN4RWVRak5oeG14MklKbVB1ajlFeUQ4VTBXZVNGNXNIXzUxLTRVNjVNZVZFZUllZllNZ2V4dUdXaGkycGZCT3E?oc=5",
-      "fecha": "2026-11-30T12:14+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "f17d94dac299",
-      "titulo": "Japan, UAE agree to triple joint oil stockpiling capacity in Japan",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQVpuX0R2eXBuNF9UYWJpS3pGbmExR1dHYXQzQlk5SEcxZVgzUUNQZWpqbDJsRG4xRXZkd3N5VC1iSU5FQS1ldmpPUmZnRTZUd24yZno4Q2lGZmxtbFpOM0JSbXJ0N0NvOHM1bDhvRzIzNHVsdkxTNHduWlB0UEVfLVFBNUxPSnRZcno3azdIcWhKek1kQjQ2OEJjR1JEX3RJXzVrLTh3Y21oSWFGbHg1dQ?oc=5",
-      "fecha": "2026-11-30T10:21+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "8e127bb23fed",
-      "titulo": "Iraq in talks with OPEC to raise oil quota to 5.9 million bpd, deputy PM for energy says",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaVdSWDZTRDdqOFVfZ3ZxcklidGhxMG1xcUhXeEp2cjN1TkYwOVExdS13X21YRzNxRnlXdmZJd3EyRVkzUF9UdmwtRzk0MWlYcnlrbnJjeGJhWGZtQXctUWdxSHBER1VHWlFYR0ZjbmZhQWNOV0dZM0plZ3RUVVZPUWZZZ28xU3BFLTQ0enc1dS14QllJWXNhZHR0QlpoVkhuTGtaVDc4bkZCdjlWdEZtc3dXdHZhSWZ6M1p5V1FtdnlWbGs?oc=5",
-      "fecha": "2026-11-30T08:28+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
+      "id": "ef25d2de8dc2",
+      "titulo": "Precios de los combustibles registran nueva baja este lunes",
+      "fuente": "Soy502 (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWTdNenJvUU5ncXlLelZZanR2QW1hWWxObGlNY1BBcXcyeVloOUNycXBkMlpOMW5laWdjQVl1eTNja1ZZT0lYMVBySHJUNVJKUExjekthN0NwMG10ZVJrb1oxNTBYQW5OQWlJc2VkOTdnX1pjNjlHcmF5MkdmSVNFVFk1cXplNkJXY3ZqdTJYTEViRWdpQWc?oc=5",
+      "fecha": "2026-11-30T12:41+00:00",
+      "idioma": "es",
+      "etiqueta": "BAJA",
+      "razon": "El titular apunta a precios más bajos.",
       "clasificado_por": "reglas"
     }
   ]
