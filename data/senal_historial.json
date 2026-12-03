@@ -435,9 +435,9 @@
   },
   {
     "fecha": "2026-12-03",
-    "puntaje": 64,
+    "puntaje": 63,
     "tendencia": "alza",
     "veredicto": "Llena HOY",
-    "cambio_estimado_q": 0.7
+    "cambio_estimado_q": 0.65
   }
 ]

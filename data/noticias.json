@@ -1,12 +1,34 @@
 {
-  "actualizado": "2026-12-03T13:17+00:00",
+  "actualizado": "2026-12-03T15:45+00:00",
   "nuevas": 40,
   "balance_7d": {
     "ALZA": 12,
-    "BAJA": 6,
-    "NEUTRAL": 32
+    "BAJA": 7,
+    "NEUTRAL": 31
   },
   "noticias": [
+    {
+      "id": "25cd2a5fdce6",
+      "titulo": "Oil Falls More Than 2% as U.S. Stockpiles Grow",
+      "fuente": "OilPrice.com",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Falls-More-Than-2-as-US-Stockpiles-Grow.html",
+      "fecha": "2026-12-03T14:20+00:00",
+      "idioma": "en",
+      "etiqueta": "BAJA",
+      "razon": "El titular apunta a precios más bajos.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "ca801db86e56",
+      "titulo": "Russia-Owned Serbian Refinery Seeks Extension of U.S. Sanctions Waiver",
+      "fuente": "OilPrice.com",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Owned-Serbian-Refinery-Seeks-Extension-of-US-Sanctions-Waiver.html",
+      "fecha": "2026-12-03T13:30+00:00",
+      "idioma": "en",
+      "etiqueta": "ALZA",
+      "razon": "El titular apunta a precios más altos.",
+      "clasificado_por": "reglas"
+    },
     {
       "id": "e69ceec9512e",
       "titulo": "Saudi Arabia’s Non-Oil Economy Shows Signs of Strain",
@@ -530,28 +552,6 @@
       "fuente": "OilPrice.com",
       "url": "https://oilprice.com/Energy/Energy-General/Big-Oil-Turns-Electricity-Supplier-to-Big-Tech.html",
       "fecha": "2026-11-30T23:00+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "8da366386201",
-      "titulo": "Corn Farmers Want More Ethanol in Your Gas. Refiners Say You'll Pay for It",
-      "fuente": "OilPrice.com",
-      "url": "https://oilprice.com/Alternative-Energy/Biofuels/Corn-Farmers-Want-More-Ethanol-in-Your-Gas-Refiners-Say-Youll-Pay-for-It.html",
-      "fecha": "2026-11-30T22:00+00:00",
-      "idioma": "en",
-      "etiqueta": "ALZA",
-      "razon": "El titular apunta a precios más altos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "39284ff38ee7",
-      "titulo": "How Baghdad Just Killed Kurdistan’s Oil Dream -- And Why Trump Allowed It",
-      "fuente": "OilPrice.com",
-      "url": "https://oilprice.com/Energy/Crude-Oil/How-Baghdad-Just-Killed-Kurdistans-Oil-Dream-And-Why-Trump-Allowed-It.html",
-      "fecha": "2026-11-30T20:00+00:00",
       "idioma": "en",
       "etiqueta": "NEUTRAL",
       "razon": "Sin efecto claro en el precio local.",
