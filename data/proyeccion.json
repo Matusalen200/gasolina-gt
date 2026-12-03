@@ -1,50 +1,50 @@
 {
-  "actualizado": "2026-10-19T07:44-06:00",
+  "actualizado": "2026-12-03T07:17-06:00",
   "estado": "calibrando",
   "metodo": "traslado_simple",
-  "n_semanas": 1,
-  "fecha_base": "2026-10-12",
+  "n_semanas": 7,
+  "fecha_base": "2026-11-30",
   "base": {
-    "regular": 34.86,
-    "superior": 36.17,
-    "diesel": 41.69
+    "regular": 26.22,
+    "superior": 28.73,
+    "diesel": 36.75
   },
   "validacion": {},
   "error_medio_q": null,
   "coeficientes": null,
   "semanas": [
     {
-      "fecha": "2026-10-20",
-      "regular": 34.68,
-      "superior": 35.99,
-      "diesel": 41.51,
-      "rango_bajo": 33.93,
-      "rango_alto": 35.43
+      "fecha": "2026-12-08",
+      "regular": 26.83,
+      "superior": 29.34,
+      "diesel": 37.36,
+      "rango_bajo": 26.08,
+      "rango_alto": 27.58
     },
     {
-      "fecha": "2026-10-27",
-      "regular": 34.68,
-      "superior": 35.99,
-      "diesel": 41.51,
-      "rango_bajo": 33.62,
-      "rango_alto": 35.74
+      "fecha": "2026-12-15",
+      "regular": 26.83,
+      "superior": 29.34,
+      "diesel": 37.36,
+      "rango_bajo": 25.77,
+      "rango_alto": 27.89
     },
     {
-      "fecha": "2026-11-03",
-      "regular": 34.68,
-      "superior": 35.99,
-      "diesel": 41.51,
-      "rango_bajo": 33.38,
-      "rango_alto": 35.98
+      "fecha": "2026-12-22",
+      "regular": 26.83,
+      "superior": 29.34,
+      "diesel": 37.36,
+      "rango_bajo": 25.53,
+      "rango_alto": 28.13
     },
     {
-      "fecha": "2026-11-10",
-      "regular": 34.68,
-      "superior": 35.99,
-      "diesel": 41.51,
-      "rango_bajo": 33.18,
-      "rango_alto": 36.18
+      "fecha": "2026-12-29",
+      "regular": 26.83,
+      "superior": 29.34,
+      "diesel": 37.36,
+      "rango_bajo": 25.33,
+      "rango_alto": 28.33
     }
   ],
-  "nota": "Calibrando: solo hay 1 semanas con datos del MEM y de mercado (se necesitan 10). Mientras tanto se muestra un traslado simple del cambio de la gasolina en EE.UU. desde el último dato del MEM (2026-10-12)."
+  "nota": "Calibrando: solo hay 7 semanas con datos del MEM y de mercado (se necesitan 10). Mientras tanto se muestra un traslado simple del cambio de la gasolina en EE.UU. desde el último dato del MEM (2026-11-30)."
 }
