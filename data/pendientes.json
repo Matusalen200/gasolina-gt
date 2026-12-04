@@ -202,5 +202,17 @@
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNFd5NzZNa1U0N3RJNDJZWVlHSDlMMWZYZDJxZmdPQ3A1QVFVS0VmdWE2VVhnZXBqbDZ3SndxZFdfdUdOVlc4V25CYW1la2dvaHRMWmFCU3FkTk5iNTU3RmdmOWcyUlFfYWRHOTB0QV9GcnVyaGNnZ1BYRlVuTGpMVmE0aEdPdkxPaWJMdkMtdU5PSnpXOTkzd3VIVzdob3ZadWFzbk40QS1MRW9F?oc=5",
     "detectado": "2026-12-03T09:44-06:00",
     "avisado": false
+  },
+  "2026-12-04|diesel": {
+    "estado": "pendiente",
+    "producto": "diesel",
+    "fecha": "2026-12-04",
+    "valor": 35.39,
+    "antes": 17.95,
+    "salto": 17.44,
+    "fuente": "TV Azteca Guatemala",
+    "url": "https://tvaztecaguate.com/economia/2026/12/04/combustibles-registran-una-leve-rebaja-este-viernes-estos-son-los-nuevos-precios/",
+    "detectado": "2026-12-04T15:25-06:00",
+    "avisado": false
   }
 }

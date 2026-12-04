@@ -442,9 +442,9 @@
   },
   {
     "fecha": "2026-12-04",
-    "puntaje": 25,
-    "tendencia": "alza",
-    "veredicto": "Llena HOY",
-    "cambio_estimado_q": 0.35
+    "puntaje": -3,
+    "tendencia": "estable",
+    "veredicto": "Sin apuro",
+    "cambio_estimado_q": 0.2
   }
 ]
