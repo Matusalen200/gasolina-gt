@@ -446,5 +446,12 @@
     "tendencia": "estable",
     "veredicto": "Sin apuro",
     "cambio_estimado_q": 0.2
+  },
+  {
+    "fecha": "2026-12-05",
+    "puntaje": 10,
+    "tendencia": "estable",
+    "veredicto": "Sin apuro",
+    "cambio_estimado_q": 0.25
   }
 ]

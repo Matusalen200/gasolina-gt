@@ -1,12 +1,45 @@
 {
-  "actualizado": "2026-12-04T21:25+00:00",
+  "actualizado": "2026-12-05T21:16+00:00",
   "nuevas": 40,
   "balance_7d": {
-    "ALZA": 12,
-    "BAJA": 15,
+    "ALZA": 13,
+    "BAJA": 14,
     "NEUTRAL": 23
   },
   "noticias": [
+    {
+      "id": "4299be74f687",
+      "titulo": "Trump’s Solar Crackdown Sparks Growing Republican Opposition",
+      "fuente": "OilPrice.com",
+      "url": "https://oilprice.com/Alternative-Energy/Solar-Energy/Trumps-Solar-Crackdown-Sparks-Growing-Republican-Opposition.html",
+      "fecha": "2026-12-05T16:00+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "db66888a122c",
+      "titulo": "EXCLUSIVE: Exxon inspected key Venezuela oil project where China has stake, sources say",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRDRfSXNNa01OU092XzRpSlhfR2tFNkdZVkpIVERyeHdfZFphczN1QVd1NHJYZGZubG5XbVVRY2pXd2JlLXZtSkJOaGZDVkJ1aDctb3dTZWVoTEE2ZGJnd1RMY3JNYW1GT3dVR0tlcVczTWFsRXpQTWNibUlTTlIzOGx3RU5tWlNYLWkxXzU3M3hfN0xsdnRxZVp1bHViVXQxUTBXdnhpOXBYYVJXT2ZCR2NMYW95WDY0ZjVhMXdycnpSa3dMLXc?oc=5",
+      "fecha": "2026-12-04T20:58+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "bdb7478cff31",
+      "titulo": "Brazil's trade surplus rises 33% as higher oil prices boost exports",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOUtvY1BDS000WFoyZ2dONVZKamxjUUMwRUl5YWRUTTE5M3Z5SlZJaldvM1RPMVM2T0gwVmFPUWtxNGlMMWUzY3hmNEFocDBKdnVkZi1SZElpZUdBSmZoUEVwTUowUG1PajFxTVRfckwtdzFUYVJ6NmZPOW1uTV84SUIzQTFkWGkwMmVhZnB5S3FtR2I2Z0dmSVZmZ2hWU2VCNlRNRFEyNHhRVkE1UGtqckJqOA?oc=5",
+      "fecha": "2026-12-04T18:42+00:00",
+      "idioma": "en",
+      "etiqueta": "ALZA",
+      "razon": "El titular apunta a precios más altos.",
+      "clasificado_por": "reglas"
+    },
     {
       "id": "5f7a5ccfb6de",
       "titulo": "U.S. Oil, Gas Rig Count Still Stuck in the Mud",
@@ -459,6 +492,17 @@
       "clasificado_por": "reglas"
     },
     {
+      "id": "e5d89e685dd3",
+      "titulo": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcEVoM21IS29VaHgzLVJ1Z1VtWUdrOE5RcnVCN21JMkw3bUxESmwtdVZzYzNuYnladW1icDZjQlhCVWVSQjdSYndoNkQ3RUxYX0tCOGZnZnAwSWRHN1NabF9tQXNfTnluNWFPXzVfdnk5STlKcW5VcEQzRHE1WmNHT1F5NUVMZ2pPa3djcEhtcEZ1Z0k3QV9CaGZCeDg2NHd4dURQRlpHQXBsZw?oc=5",
+      "fecha": "2026-12-02T20:42+00:00",
+      "idioma": "en",
+      "etiqueta": "ALZA",
+      "razon": "El titular apunta a precios más altos.",
+      "clasificado_por": "reglas"
+    },
+    {
       "id": "45e8ea9dc6c2",
       "titulo": "ExxonMobil Unleashes Its Next Wave of Oil Production Growth",
       "fuente": "OilPrice.com",
@@ -467,6 +511,17 @@
       "idioma": "en",
       "etiqueta": "ALZA",
       "razon": "El titular apunta a precios más altos.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "d1a04750d61e",
+      "titulo": "Colombia amends regulation to streamline licensing for oil, mining, and energy projects",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNXU3NGdYc1o3M2tjbDRXZl84by1TUG0wanB4MmdEVDl4aGNxMk10cTNrM0NMSHhsMXd5X2w0ZVRscDYtajRraUxSb18zeGduV194WGNINlRLUUI4U2RBRVk4SHhzRVloT3VYZVVscG5oeXpJcE80RDZRelloQm5rVklNSkRubThOaTlVTmVNcHpxS2pIRkMyeGROZ01MN2ktT3g2bi1pczNWU2lFNmhYSmdXYXBLb1U?oc=5",
+      "fecha": "2026-12-02T19:49+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
       "clasificado_por": "reglas"
     },
     {
@@ -500,61 +555,6 @@
       "idioma": "en",
       "etiqueta": "NEUTRAL",
       "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "01a004461a6a",
-      "titulo": "Mapping the Market: Gasoline could be headed lower still",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOC0tRUJwd0Frenh0VkxTQWRJa29tSm1EZzZ6TllqU0VJeHU4OHM1aUo2X3BVNnNCbFJ4NGVIZ2dRWDMyMXdmcHhsOXNxRWdmTi1KYWN0c2NET3pIVDg5cTdHUUZJSGlZOFVUcmRYSHlKQkZ1TDBFTlN0X2F0TjkzTEhodURfekZH?oc=5",
-      "fecha": "2026-12-02T11:03+00:00",
-      "idioma": "en",
-      "etiqueta": "BAJA",
-      "razon": "El titular apunta a precios más bajos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "6e556cd5f8a8",
-      "titulo": "EXCLUSIVE: Russian gasoline output falls 24% in November as drone attacks hit refineries, sources say",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNejVheVI5ZEdYZU4zQ2VlOFhuMFp3WjFmX0ZsQTFHZm81V2hZMmVPSDBzNkNNVTJZSUROclhVcVA2YlBLaU1xUzdtMGQ0WURGX21NalB5d3Q1cjZCNnU0RWdwQVBZOGRPZlkwY0Nyb0VLczVPejF4VXhtNE9FcGxFVnF6d1RKTGp2a0ZnYWFVNmFaUkdqeGtrMFQ1VGprSnhpM2VTUFgtOHlKOW9lWmRidTZ4NmlXemQ5ekN5UzluUThPeEE4LWNnOU5R?oc=5",
-      "fecha": "2026-12-02T09:33+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "0bac26daa684",
-      "titulo": "Kenya Launches Oil Production After Nearly 15 Years of Waiting",
-      "fuente": "OilPrice.com",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Kenya-Launches-Oil-Production-After-Nearly-15-Years-of-Waiting.html",
-      "fecha": "2026-12-02T08:00+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "f1cd5a665169",
-      "titulo": "South African rand slips as oil rebounds and gold softens",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRmZhYk9UWjNkLTBaVFhlSy1CdzhnSlVaYkFnMDFPclpwdDEyQnlBQk9lWjBQRmdFU283Q1lrdEx6dm9GNldyMXZaZ1lnWnJfR0NVcE9UOUhCZWZWT2JtcWtvbVFSMi04aFRiZXZVQzZQN1JmQk05RHVYTFJDYWwwdWNxQldQRktySWJndnJ4N1RQNlNOTG5OSVhyT25HSzVl?oc=5",
-      "fecha": "2026-12-02T07:08+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "073cc8b6009d",
-      "titulo": "Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports",
-      "fuente": "OilPrice.com",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Threats-to-Gulf-Oil-Exports.html",
-      "fecha": "2026-12-02T06:30+00:00",
-      "idioma": "en",
-      "etiqueta": "ALZA",
-      "razon": "El titular apunta a precios más altos.",
       "clasificado_por": "reglas"
     }
   ]
