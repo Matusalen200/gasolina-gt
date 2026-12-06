@@ -1,12 +1,23 @@
 {
-  "actualizado": "2026-12-05T21:16+00:00",
+  "actualizado": "2026-12-06T21:15+00:00",
   "nuevas": 40,
   "balance_7d": {
     "ALZA": 13,
-    "BAJA": 14,
-    "NEUTRAL": 23
+    "BAJA": 13,
+    "NEUTRAL": 24
   },
   "noticias": [
+    {
+      "id": "e163c7169bae",
+      "titulo": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal",
+      "fuente": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Energy-General/Trump-Officials-Claim-US-Could-Get-35B-from-Bizarre-Lukoil-Deal.html",
+      "fecha": "2026-12-05T22:00+00:00",
+      "idioma": "en",
+      "etiqueta": "ALZA",
+      "razon": "El titular apunta a precios más altos.",
+      "clasificado_por": "reglas"
+    },
     {
       "id": "4299be74f687",
       "titulo": "Trump’s Solar Crackdown Sparks Growing Republican Opposition",
@@ -151,6 +162,17 @@
       "clasificado_por": "reglas"
     },
     {
+      "id": "a7e4bbb00132",
+      "titulo": "Capsized diesel tanker towed to mainland Spain for fuel extraction",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdVg0c0tSQ3NJTm10UHZtSGM4ckZnZEh3TG0xUmdDdGpYMjd1YXFxZVlGcGI3OFhiYXJWY0pERkhrTUE2WGlmbHFhcDlZX0RBRUtSSHNlNzgzblRfSE9YaWNGX2prdkJVbEtfZmRUWG0zcFRCeGxLOFlwa2w5cWpFNWhEYUg1UDBBYWxuTEN5SEJ1cHplU09SaVJCVzdCR0FVNHNHOU85NFJ4eXE0V05lTElDUkRGdw?oc=5",
+      "fecha": "2026-12-04T12:45+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
       "id": "e5a291d121ff",
       "titulo": "Oil Markets Torn Between Tanker Attacks and Record U.S. Production",
       "fuente": "OilPrice.com",
@@ -189,6 +211,17 @@
       "fuente": "Reuters (vía Google News)",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcTZ5b28yQjlYcHAxT1VyUTlDTm82N1Zac2VWa1ViOEpFZzdxcnRPbXlGSUZkWUhGaFVfMlJNbm5ySHhxUjluTGRCZm1KbGkzcnJjbFJvcE1QdnpaWWNoZy1GS0wwYWpnaUotUXlfTVJYeHJUVENrRHlwVzAtdXloS0ZWaGtqdE4wZDFNT21HYmRCNVI1R1JVMDZmcS1Jbl9PSFE?oc=5",
       "fecha": "2026-12-04T10:27+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "5058fdbb4e81",
+      "titulo": "Kenya starts pumping crude oil after near 15-year wait",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc3otQzhOVThHVFhGNk5Ya1o4blJ5UWlQeGZ2bzFZNmRWTWRqdkhGWGtFU01FMlBLM0Y3cnVVeV9aUDBzUm1aQldzUzF3bk5CUTNZSTF3MUh6dU9vOHlFS0twRV9oXzdMblFvSjluOWFOSjN2LU1EQnN1VjVTbW1fSHhzcXBoT2IyeURSeDFYZ1FHQzctMXMyVVNBNElPckdTdFhVaC15TjRNMmRaRkRoQ1BYRzlMZw?oc=5",
+      "fecha": "2026-12-04T08:00+00:00",
       "idioma": "en",
       "etiqueta": "NEUTRAL",
       "razon": "Sin efecto claro en el precio local.",
@@ -519,39 +552,6 @@
       "fuente": "Reuters (vía Google News)",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNXU3NGdYc1o3M2tjbDRXZl84by1TUG0wanB4MmdEVDl4aGNxMk10cTNrM0NMSHhsMXd5X2w0ZVRscDYtajRraUxSb18zeGduV194WGNINlRLUUI4U2RBRVk4SHhzRVloT3VYZVVscG5oeXpJcE80RDZRelloQm5rVklNSkRubThOaTlVTmVNcHpxS2pIRkMyeGROZ01MN2ktT3g2bi1pczNWU2lFNmhYSmdXYXBLb1U?oc=5",
       "fecha": "2026-12-02T19:49+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "3f2530356650",
-      "titulo": "Gulf oil exports edge down in November as ship attacks stay near record high",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY1ZCTnhCbGRFOGljUWhYSXFtOHA1cXY0X2Q5QkNuVmJlamtJcmJ5UG5xZlVxTjdzTUFSWWQwNjdOMUxxWm92VDFNQ0dCa0h0dGU2LUhuQzhfbWt4OFNvX0ExcGc5WGxybDhMM1hNVGNxX2hVM1R0Tnl3RWIyUDVLX09YN3RGa1I0MllkaVJ0R3lvazMyb1lUN3k5VTRGSVVXU0g5SFUteTYwUlR0eUtBMXpvMXliaDB5VWRzejJnZw?oc=5",
-      "fecha": "2026-12-02T18:37+00:00",
-      "idioma": "en",
-      "etiqueta": "ALZA",
-      "razon": "El titular apunta a precios más altos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "570504dae3b5",
-      "titulo": "Nigeria's Dangote refinery shares close 10% lower on second trading day after record IPO",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWDF3S2c3dmR2c05xOWxWa3JJNEtrR1Q1aTdLamstRkFpWmY3Y1JDUHBITUE2ZFVucm10SzBPSGl5bVp3TUNsYUhObDliVUpwanVVSHdvU1N4U1ljUWwyMExVLUVVakxHTHQ5Y2dDV29yUDZMdF9mX3hKbTRqdXA3VWMzOTAySWxsZ0o2d0Q5VGNzWTdpdkt5SEI0bHdVUF9HeHdJYVYwQi1uNC04clJCdlZZTXZfZGpuVUFwWm43Q2RpcUFvSWg4?oc=5",
-      "fecha": "2026-12-02T17:02+00:00",
-      "idioma": "en",
-      "etiqueta": "BAJA",
-      "razon": "El titular apunta a precios más bajos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "88aaa6b0a41a",
-      "titulo": "Nevada relies on neighboring states for its transport fuels",
-      "fuente": "EIA",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
-      "fecha": "2026-12-02T14:00+00:00",
       "idioma": "en",
       "etiqueta": "NEUTRAL",
       "razon": "Sin efecto claro en el precio local.",
