@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-08T22:19+00:00",
+  "actualizado": "2026-12-08T23:58+00:00",
   "nuevas": 40,
   "balance_7d": {
     "ALZA": 10,
-    "BAJA": 9,
-    "NEUTRAL": 31
+    "BAJA": 10,
+    "NEUTRAL": 30
   },
   "noticias": [
     {
@@ -525,6 +525,17 @@
       "clasificado_por": "reglas"
     },
     {
+      "id": "2446760ac2f8",
+      "titulo": "Oil falls after US employment declines, crude inventories build",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5",
+      "fecha": "2026-12-04T14:12+00:00",
+      "idioma": "en",
+      "etiqueta": "BAJA",
+      "razon": "El titular apunta a precios más bajos.",
+      "clasificado_por": "reglas"
+    },
+    {
       "id": "3c6138247803",
       "titulo": "Wider Russian Urals discounts fail to stem India's Saudi oil buying",
       "fuente": "Reuters (vía Google News)",
@@ -544,17 +555,6 @@
       "idioma": "en",
       "etiqueta": "BAJA",
       "razon": "El titular apunta a precios más bajos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "a7e4bbb00132",
-      "titulo": "Capsized diesel tanker towed to mainland Spain for fuel extraction",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdVg0c0tSQ3NJTm10UHZtSGM4ckZnZEh3TG0xUmdDdGpYMjd1YXFxZVlGcGI3OFhiYXJWY0pERkhrTUE2WGlmbHFhcDlZX0RBRUtSSHNlNzgzblRfSE9YaWNGX2prdkJVbEtfZmRUWG0zcFRCeGxLOFlwa2w5cWpFNWhEYUg1UDBBYWxuTEN5SEJ1cHplU09SaVJCVzdCR0FVNHNHOU85NFJ4eXE0V05lTElDUkRGdw?oc=5",
-      "fecha": "2026-12-04T12:45+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
       "clasificado_por": "reglas"
     }
   ]
