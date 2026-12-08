@@ -1,12 +1,199 @@
 {
-  "actualizado": "2026-12-06T21:15+00:00",
+  "actualizado": "2026-12-08T02:51+00:00",
   "nuevas": 40,
   "balance_7d": {
-    "ALZA": 13,
-    "BAJA": 13,
-    "NEUTRAL": 24
+    "ALZA": 10,
+    "BAJA": 11,
+    "NEUTRAL": 29
   },
   "noticias": [
+    {
+      "id": "4ab1a0e0fea3",
+      "titulo": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
+      "fecha": "2026-12-08T02:01+00:00",
+      "idioma": "en",
+      "etiqueta": "BAJA",
+      "razon": "El titular apunta a precios más bajos.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "3013cdfa941c",
+      "titulo": "Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ?oc=5",
+      "fecha": "2026-12-08T01:46+00:00",
+      "idioma": "en",
+      "etiqueta": "BAJA",
+      "razon": "El titular apunta a precios más bajos.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "94fd9cd31119",
+      "titulo": "Libya’s Oil Revival Threatened by Spillover From the Ukraine War",
+      "fuente": "OilPrice.com",
+      "url": "https://oilprice.com/Geopolitics/Africa/Libyas-Oil-Revival-Threatened-by-Spillover-From-the-Ukraine-War.html",
+      "fecha": "2026-12-08T01:00+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "f825b5b81a3f",
+      "titulo": "Laser Uranium Enrichment Gets Its First Commercial License",
+      "fuente": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Energy-General/Laser-Uranium-Enrichment-Gets-Its-First-Commercial-License.html",
+      "fecha": "2026-12-07T22:00+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "fd979b129480",
+      "titulo": "Oil settles down almost 2% on mixed supply outlook",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5",
+      "fecha": "2026-12-07T20:19+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "fc74272b81c9",
+      "titulo": "Diésel baja Q4 en 13 días: estos son los precios de los combustibles este 7 de diciembre",
+      "fuente": "Prensa Libre",
+      "url": "https://www.prensalibre.com/economia/diesel-baja-q4-en-13-dias-estos-son-los-precios-de-los-combustibles-este-7-de-diciembre/",
+      "fecha": "2026-12-07T20:08+00:00",
+      "idioma": "es",
+      "etiqueta": "BAJA",
+      "razon": "El titular apunta a precios más bajos.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "ae286969d057",
+      "titulo": "How Qatar’s Latest LNG Deal Fits Into Trump’s New World Order",
+      "fuente": "OilPrice.com",
+      "url": "https://oilprice.com/Geopolitics/Africa/How-Qatars-Latest-LNG-Deal-Fits-Into-Trumps-New-World-Order.html",
+      "fecha": "2026-12-07T19:00+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "d37dff2e1b38",
+      "titulo": "Iran says four oil tankers hit mines, caught fire in Strait of Hormuz",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMTF4Wm9JVnVjMWJ4c3VBWm5UMzduMVpPMUkzRnZsVVRSbHlTTmg2S191cUJ1cXhSWnRXdGlscWxreFluMG1OSnRzWmtuaERRVUJkMzdsRGhCNm9mcjQ5dG9xX09ldGlfLWxfTjIwMlVvT1h5RHl0Zm83cXdoM1ZjTzBHdWpWRjNKbXIwRmtBcV9fMUVwYUhlLWhUdTVVSTY2ZS1DbWtmSQ?oc=5",
+      "fecha": "2026-12-07T18:09+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "7ae2b2613477",
+      "titulo": "Why a Weaker OPEC Could Be Bad News for American Oil Producers",
+      "fuente": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Energy-General/Why-a-Weaker-OPEC-Could-Be-Bad-News-for-American-Oil-Producers.html",
+      "fecha": "2026-12-07T17:00+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "fe077205b44b",
+      "titulo": "Tatneft Caps Fuel Sales as Ukrainian Drones Cripple Russian Supply",
+      "fuente": "OilPrice.com",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Tatneft-Caps-Fuel-Sales-as-Ukrainian-Drones-Cripple-Russian-Supply.html",
+      "fecha": "2026-12-07T16:30+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "fe9c4931624a",
+      "titulo": "The Oil Lesson Warren Buffett Wrote in 1979",
+      "fuente": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Crude-Oil/The-Oil-Lesson-Warren-Buffett-Wrote-in-1979.html",
+      "fecha": "2026-12-07T16:00+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "ab2d462a2512",
+      "titulo": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+      "fuente": "EIA",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "fecha": "2026-12-07T14:00+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "4037d08b64f3",
+      "titulo": "Russia's Tatneft the latest to limit fuel sales after Ukrainian refinery attacks",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb2laVlU2NUVNekhGWmdNaXdvOVVmXzZWVkhzRS1vd0s2LXNIM0FLS1NDaDBfTWlhY3NzWm5qTVh2WGROQzRGck12MDJsaXQ4RHhZN0pTV0pMeHRja25zQUlQTHNXS01NenFIVlg1Zk9MeXl3eF8wMm9EdDRsT0Z4T0FKNXBHcGk1TW5hLTZaMzdJa1NESkFsZ3lLaEhOSzBLeEVXYThNR01QMk1PT0ZYN0o2SVdNaS1aUk0ya09FMUxPQQ?oc=5",
+      "fecha": "2026-12-07T13:51+00:00",
+      "idioma": "en",
+      "etiqueta": "ALZA",
+      "razon": "El titular apunta a precios más altos.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "b25de1e4f83d",
+      "titulo": "Norway's government limits future Arctic oil drilling to secure backing for budget",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmVLbmJveTYzb3FaN1VqUGFHWk5wRF9mSWVmMlp3Qk40SENMZ1AtM1RPRDI0Yms5azdsUlM4RFAyWHpiclYzb0F0Y2IwX0JUOG9RazVGamVHaXV1RVkwcUxFSXBFM2hxSm1YN1VvMEdoZ0ZDVFBEY2Y1VVI2Wlg4ZlNzRi1aTU9PMk5HMjlGTlY3UDNsM1NaMTBZT2xYQmRSLVRBVFdDVWtmUQ?oc=5",
+      "fecha": "2026-12-07T11:32+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "301bddd2c09d",
+      "titulo": "COMMENTARY: Asia's refiners battle for profits as high fuel prices can't offset costs",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTm9YNDZNaU40OGotZGNIeG1pVUdCTVFvaDhyRzZuQ0JBRFRSYVR4bUpCQ09yX0NaUUxaSVViWS1oNGg1OVhuRjhKbnNoenZSTTIyS0dhbm90UXlHNUZxY0NUQnVmT2ZvTVlWVGE0dnpCQlROZ2pjNG9Tczd2OE5Vdk9xYVl6V0ZwaEZPazE5VXUwenFkbGF5UE1wYlVtTVZvTE9zWXZGNGtJclMzdGV4VDA3OWwxeTFwaGl1SHRxZ056SkNEUmgzZEdwVHRXQQ?oc=5",
+      "fecha": "2026-12-07T11:01+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "8213d187d9b2",
+      "titulo": "Russia says OPEC+ to continue with current oil output quotas into 2027",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVG83Ykt2a3Q2bmlvVDB0bTdmNXo3eklxUTJpYXprTDhPa2w2cmt5Sl9KN3lHdjZOVDBoaU1GUVFjQkkzdUZLMnloM3NJZk9yWmp1czFHb1VWM3FWM24ycGpZQmpNVlRnbjFpeDNCWFhaR2ZxTUhOS1RmT1J5R0VJTXQyaFp6TnJ2TUtKNGUyanRLaEE5VmZ1VG5Qc0g3bXNuQ3BiWkxabTVJVmhVS0p6UXJkVnJNdHNGRnc?oc=5",
+      "fecha": "2026-12-07T10:55+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "dd5e35eef990",
+      "titulo": "Nestle, Bunge put palm oil firm First Resources on 'no-buy' list for suspected violations",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ3B2SzR3RnJrZW5WaTRHQ3Z2clFiWGZ1a3RQdGtidzNIWXYwaDBjVkpBaC05aW9hekRiQkRHZ3p3eFNRMzBCdnlVOE1VZHlQRDhQNWJXZmoxR3BGOFNRcjE0MXdHMDFTNkhaMHZaZUFERERndGMtSXFtZWlwekpLOFdWbWpaX2lYbHBlRGRycGxoNUQ3TlU2ZkFWVkJjS19uT2JRZHFpNV9PNUJkR21lRUFyWjExMEliOE9BQ3V2S3V3QjVobFJSeGM3MWJoWUNQa1E?oc=5",
+      "fecha": "2026-12-07T10:32+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
     {
       "id": "e163c7169bae",
       "titulo": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal",
@@ -368,193 +555,6 @@
       "idioma": "en",
       "etiqueta": "BAJA",
       "razon": "El titular apunta a precios más bajos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "866b5beb8759",
-      "titulo": "Nigeria's Dangote refinery shares briefly fall back to near IPO price",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRnBQX0ZVRmRxVjZYeWRjZlYtV1pnd1dGdnVHOFF5d2tSbUZibnJLYnZYNXJNT3F3VERSblAtaXZ6QnE5SDZRM1ZXeGxHV21obUZGWGt2dXFESjF0N1ZDXzFHMk9rYjUzTFpjM3R4UWNkc0pHazFZVHQxdXN1VWlMZi1LcHZBOGsyTWk0dkE0MnVxWkVxOHFTZ2E5VWxxMV9ZZE5wa0NCZnAxNEpFYktRSTU0VEtzbjU2SVk2ODk2eUFDY2M?oc=5",
-      "fecha": "2026-12-03T16:04+00:00",
-      "idioma": "en",
-      "etiqueta": "BAJA",
-      "razon": "El titular apunta a precios más bajos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "55732fe043f8",
-      "titulo": "Fuel sales restrictions across Russia",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb3NPclB2aVg4UEpYVUZrOEx3NVplQ19namxQbXZIYVdILVVMQ3RFNUxLbTZjTjdQUGpKU2I1azZvYVN4blNkeUQyUmtjTUFQVjd4c2szWHBiRHBxdWJpcTNOZjdQY19nQjdEM19KOUtxVUdmRDJiVU1NazhQeVlacklkaDZVamRuQkRyeEEwY1NudkU?oc=5",
-      "fecha": "2026-12-03T14:29+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "944b020b5f81",
-      "titulo": "Russian motorists wait in line as gasoline shortages return",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcjA3VTVITFlwc1laeXVhb2I0WkNDTDlDem5wLUxZX0haVnVmS3NsSFJDNU9YS0V1cGlISXRIUHhqMG5EZmltUG1sY0ZtNW5JcWFCSXk3ZVdCNE92VTViNWVzczVURE81VHZ4SVFvYzdzajVKOENiQXZreWNMT0dsNmlHUXVtLTBiLWlRYm0zeDlTeTJSQXFDN2JWU0FoZ2FROW1YYlg4QzA?oc=5",
-      "fecha": "2026-12-03T14:28+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "25cd2a5fdce6",
-      "titulo": "Oil Falls More Than 2% as U.S. Stockpiles Grow",
-      "fuente": "OilPrice.com",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Falls-More-Than-2-as-US-Stockpiles-Grow.html",
-      "fecha": "2026-12-03T14:20+00:00",
-      "idioma": "en",
-      "etiqueta": "BAJA",
-      "razon": "El titular apunta a precios más bajos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "ca801db86e56",
-      "titulo": "Russia-Owned Serbian Refinery Seeks Extension of U.S. Sanctions Waiver",
-      "fuente": "OilPrice.com",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Owned-Serbian-Refinery-Seeks-Extension-of-US-Sanctions-Waiver.html",
-      "fecha": "2026-12-03T13:30+00:00",
-      "idioma": "en",
-      "etiqueta": "ALZA",
-      "razon": "El titular apunta a precios más altos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "e69ceec9512e",
-      "titulo": "Saudi Arabia’s Non-Oil Economy Shows Signs of Strain",
-      "fuente": "OilPrice.com",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Saudi-Arabias-Non-Oil-Economy-Shows-Signs-of-Strain.html",
-      "fecha": "2026-12-03T09:30+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "903117ba5ee7",
-      "titulo": "Serbia's Russian-owned NIS oil firm seeks US sanctions waiver extension",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRUxlVXhOMC1WYkwxSHVETkl2MVZuemw1NThLbjBYVVB1ZUsxd1VFLTdXaUlKQ0Y0WDhfRW5pbVlqUHF6N2lsZDNwVENoZmF1VjZscnRzNk5WYVFCWmZnazBlTDFWNTZzOFotbW9uT05EenVPUnMxY0wxT0VIMjdmcVJ1dmwxQjJ6UkFoQmcxeGdZaDJUeDFRaDE1ckNKQlBhOHh4c1pUZGp2d3B5TTJyVS01ZUdfNUxXWVlnV3FQYw?oc=5",
-      "fecha": "2026-12-03T08:50+00:00",
-      "idioma": "en",
-      "etiqueta": "ALZA",
-      "razon": "El titular apunta a precios más altos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "12e001ef78cf",
-      "titulo": "Oil Prices Edge Lower Despite Mounting Middle East Supply Risks",
-      "fuente": "OilPrice.com",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Lower-Despite-Mounting-Middle-East-Supply-Risks.html",
-      "fecha": "2026-12-03T05:50+00:00",
-      "idioma": "en",
-      "etiqueta": "BAJA",
-      "razon": "El titular apunta a precios más bajos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "07f2d5ae4fc2",
-      "titulo": "Egypt's non-oil downturn deepens as costs hit eight-year high, PMI shows",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdmZSTURFSzBVY1hfY2JILWJYVVl1dnRBMjhEc2hiX2gtR1FFbzk0ZEt3ZW40VFBOV2g3MHpLYkJoQjhNVV9DdmxXNW44cVpVWGU2dFdYX3RuTzRDUUlpX0N0TTRSU3owYnJzRUxHWVE5cjM4eWJ3SXRmV3VULVNMRnQtcmFFSkJSMXBmcXZWV0NSSTUteWVkNVdvYWRNQ3dhZUc2UEtQZktHaHAyMVMyaXJhaTd4Y0k?oc=5",
-      "fecha": "2026-12-03T05:21+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "330f58efdae1",
-      "titulo": "Oil falls as investors weigh mounting supply against Gulf shipping attacks",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTNfYW40dGhPUWJtbjlEck5kUWRoQUFZMDFpVEFKM0oyYV9fS25DczdwUnNiNGFWeXNYX1NKelMxUWxLOVVLQ2RueHZyYWtIWVcybjNxeVA1amJxUjFudk1iQ1dlTEtUaEl0Q1VEOEYxVUtSaFgxcUc2NEpyS0F3eTMxR3gxYnRRanVYVER1VHpyeWxENHF1ZTF1UlhkckRFdkp1UXlOQnVVVHFYTGRoVmM3bFFvSzQx?oc=5",
-      "fecha": "2026-12-03T02:13+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "b9bc6409c744",
-      "titulo": "The 2027 Oil Glut Exists on Paper, Not in the Tanks",
-      "fuente": "OilPrice.com",
-      "url": "https://oilprice.com/Energy/Crude-Oil/The-2027-Oil-Glut-Exists-on-Paper-Not-in-the-Tanks.html",
-      "fecha": "2026-12-03T01:00+00:00",
-      "idioma": "en",
-      "etiqueta": "BAJA",
-      "razon": "El titular apunta a precios más bajos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "217a42693c77",
-      "titulo": "Continental signs production agreement for oil block in Venezuela",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbUd3b0dlR2pKQVA5WEFnRHlHNFA0UXp4cF9BS3Rxc0RRM2Nub283bHdNRTUzWHJMeEVFRkhPblJJSnlpWlhkTFFfMnlldWZMRDNETkhhMHVycGlRZ08teVhxeWR2WWFsQ21lSkVVeU8teEUtelc5ZWZzdHlUT3RqSGJYZXY2M2VWTnYtZjlhaEVxdVhCYkFRN2Y1WWF1SnVXdnA5VFlFS1BIc3RnbHBv?oc=5",
-      "fecha": "2026-12-02T22:37+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "b7b6fa5c9655",
-      "titulo": "EXCLUSIVE: Exxon inspects large Venezuela oil project in which Russia has a stake, sources say",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd3JZNGo0VWUzYmV6U2laZEhUbFlIWXIzWnAyVDBiZXFXb1ZWaXktMjZzaEEtdEwzbGtIZzdleUF0eTkzVUFBWWhWVy1kYmo3QWJ3SGlBVzB0a01kQjdKaHE5cWpFUUhwTkk2anE2bW80VkkxdDZIS0JHeGREdVpEN1J3Qm90bmk0T25mejNqTS13T2xDa3RERGpzY1hjU2RXQXh2RnM5YVFoX0FGLTc5OTJ5eDZwQlBGeHE4OHlseWNKVE1LZXJvUw?oc=5",
-      "fecha": "2026-12-02T21:09+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "142d0ccb7dcb",
-      "titulo": "Gulf Oil Exports Plunge as Glut Talk Grows",
-      "fuente": "OilPrice.com",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Gulf-Oil-Exports-Plunge-as-Glut-Talk-Grows.html",
-      "fecha": "2026-12-02T21:00+00:00",
-      "idioma": "en",
-      "etiqueta": "BAJA",
-      "razon": "El titular apunta a precios más bajos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "e5d89e685dd3",
-      "titulo": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcEVoM21IS29VaHgzLVJ1Z1VtWUdrOE5RcnVCN21JMkw3bUxESmwtdVZzYzNuYnladW1icDZjQlhCVWVSQjdSYndoNkQ3RUxYX0tCOGZnZnAwSWRHN1NabF9tQXNfTnluNWFPXzVfdnk5STlKcW5VcEQzRHE1WmNHT1F5NUVMZ2pPa3djcEhtcEZ1Z0k3QV9CaGZCeDg2NHd4dURQRlpHQXBsZw?oc=5",
-      "fecha": "2026-12-02T20:42+00:00",
-      "idioma": "en",
-      "etiqueta": "ALZA",
-      "razon": "El titular apunta a precios más altos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "45e8ea9dc6c2",
-      "titulo": "ExxonMobil Unleashes Its Next Wave of Oil Production Growth",
-      "fuente": "OilPrice.com",
-      "url": "https://oilprice.com/Energy/Energy-General/ExxonMobil-Unleashes-Its-Next-Wave-of-Oil-Production-Growth.html",
-      "fecha": "2026-12-02T20:00+00:00",
-      "idioma": "en",
-      "etiqueta": "ALZA",
-      "razon": "El titular apunta a precios más altos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "d1a04750d61e",
-      "titulo": "Colombia amends regulation to streamline licensing for oil, mining, and energy projects",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNXU3NGdYc1o3M2tjbDRXZl84by1TUG0wanB4MmdEVDl4aGNxMk10cTNrM0NMSHhsMXd5X2w0ZVRscDYtajRraUxSb18zeGduV194WGNINlRLUUI4U2RBRVk4SHhzRVloT3VYZVVscG5oeXpJcE80RDZRelloQm5rVklNSkRubThOaTlVTmVNcHpxS2pIRkMyeGROZ01MN2ktT3g2bi1pczNWU2lFNmhYSmdXYXBLb1U?oc=5",
-      "fecha": "2026-12-02T19:49+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
       "clasificado_por": "reglas"
     }
   ]

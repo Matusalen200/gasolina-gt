@@ -124,5 +124,12 @@
     "regular": 26.22,
     "diesel": 36.75,
     "fuente": "MEM (página oficial)"
+  },
+  {
+    "fecha": "2026-12-07",
+    "superior": 28.5,
+    "regular": 25.98,
+    "diesel": 35.0,
+    "fuente": "MEM (página oficial)"
   }
 ]

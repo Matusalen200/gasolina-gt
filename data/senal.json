@@ -1,27 +1,27 @@
 {
-  "puntaje": 15,
-  "tendencia": "alza",
-  "veredicto": "Llena HOY",
-  "emoji": "🔴",
-  "cambio_estimado_q": 0.25,
-  "cambio_estimado_texto": "El martes sube como Q0.25 el galón.",
+  "puntaje": -11,
+  "tendencia": "estable",
+  "veredicto": "Sin apuro",
+  "emoji": "🟡",
+  "cambio_estimado_q": -0.1,
+  "cambio_estimado_texto": "El martes casi no cambia.",
   "componentes": {
-    "gasolina_eeuu": 14.3,
-    "dolar": 0.4,
-    "noticias": 0
+    "gasolina_eeuu": -7.0,
+    "dolar": 0.8,
+    "noticias": -5
   },
   "detalle": {
-    "rbob_cambio_7d_pct": 1.43,
-    "usdgtq_cambio_7d_pct": 0.02,
-    "noticias_alza_7d": 13,
-    "noticias_baja_7d": 13,
-    "rbob_precio": 2.4644,
-    "usdgtq": 7.654,
+    "rbob_cambio_7d_pct": -0.7,
+    "usdgtq_cambio_7d_pct": 0.04,
+    "noticias_alza_7d": 10,
+    "noticias_baja_7d": 11,
+    "rbob_precio": 2.4243,
+    "usdgtq": 7.6495,
     "tipo_cambio_usado": 7.663
   },
-  "razon": "Porque la gasolina en Estados Unidos subió un poco esta semana.",
+  "razon": "Porque la gasolina en Estados Unidos casi no se movió esta semana y las noticias hablan de bajadas.",
   "redactado_por": "plantilla",
-  "actualizado": "2026-12-06T15:15-06:00",
+  "actualizado": "2026-12-07T20:51-06:00",
   "proximo_martes": "2026-12-08",
-  "fecha": "2026-12-06"
+  "fecha": "2026-12-07"
 }

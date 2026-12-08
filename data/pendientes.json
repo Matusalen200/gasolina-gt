@@ -214,5 +214,29 @@
     "url": "https://tvaztecaguate.com/economia/2026/12/04/combustibles-registran-una-leve-rebaja-este-viernes-estos-son-los-nuevos-precios/",
     "detectado": "2026-12-04T15:25-06:00",
     "avisado": false
+  },
+  "2026-12-07|superior": {
+    "estado": "pendiente",
+    "producto": "superior",
+    "fecha": "2026-12-07",
+    "valor": 39.81,
+    "antes": 28.5,
+    "salto": 11.31,
+    "fuente": "La Hora",
+    "url": "https://lahora.gt/lh-economia/mherrera/2026/12/07/gasolinas-acumulan-bajas-de-hasta-q12-83-y-el-diesel-q6-12-tras-subsidio-y-exencion-de-impuestos-now/",
+    "detectado": "2026-12-07T20:51-06:00",
+    "avisado": false
+  },
+  "2026-12-07|regular": {
+    "estado": "pendiente",
+    "producto": "regular",
+    "fecha": "2026-12-07",
+    "valor": 38.81,
+    "antes": 25.98,
+    "salto": 12.83,
+    "fuente": "La Hora",
+    "url": "https://lahora.gt/lh-economia/mherrera/2026/12/07/gasolinas-acumulan-bajas-de-hasta-q12-83-y-el-diesel-q6-12-tras-subsidio-y-exencion-de-impuestos-now/",
+    "detectado": "2026-12-07T20:51-06:00",
+    "avisado": false
   }
 }
