@@ -1,12 +1,23 @@
 {
-  "actualizado": "2026-12-10T01:26+00:00",
+  "actualizado": "2026-12-10T03:59+00:00",
   "nuevas": 40,
   "balance_7d": {
     "ALZA": 10,
-    "BAJA": 12,
-    "NEUTRAL": 28
+    "BAJA": 11,
+    "NEUTRAL": 29
   },
   "noticias": [
+    {
+      "id": "b0ddece25f54",
+      "titulo": "Oil drifts down on supply outlook, stronger dollar",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcmZRWlRfZW1EWVpBdklsYjBjc2VRbW0zRndGNUt5MzMydnl0SlAyNV9TWDVDbFYzNkVCOUluYVltRVhUNThhSmRtWUVRWWtsN2pzbi15cGZ5dWdsbzBlRFJKdTQwRnVBMlNMZzNBcHR3ektmTHJpd05vcVFSRE0waGpfYThjb3U4ZnRvd2dIeFdHb1hnSU4yTXFuUjdxWDg?oc=5",
+      "fecha": "2026-12-10T02:36+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
     {
       "id": "4ee8710e3e85",
       "titulo": "China’s Crude Buying Spree May Be Short-Lived",
@@ -16,6 +27,28 @@
       "idioma": "en",
       "etiqueta": "BAJA",
       "razon": "El titular apunta a precios más bajos.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "60d56a4aa9b1",
+      "titulo": "Egypt raises fuel prices by around 10% amid global energy market pressures",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVC1XbUVaczQ4M2FGVGtPMFZiNUE1dDBMNTRqWHRHamFIdEZhYzRTdlZlcnNuNF93OTZrYVR3VDhZMmg4MVFLT1V1engwSEczVGtYZFV5dTMyNFEtYmQyVzBxTktnem9yN3J1Y3J5QmdidTlzejNycFhSR05FcXVHck9EcThKNXVVeGg0TVJjUHdIWVkzWEJBeEFTZDFfcTBMTEYxR0czUmNtaEpORkZud1NwdWtnQW45b2JtTHIxeTFpSVU?oc=5",
+      "fecha": "2026-12-09T23:05+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "c63fe7745454",
+      "titulo": "Japan firms see Middle East conflict, oil prices as top risk for 2027",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYXBmZnFXQVBtN3hKNHZCbzJIbm45cWVYelQ5UUd5RnNHeklkOUFsRXRGQm5XSW02LWxYME9kdndURWJ1U0JjdTRVQUNUaWlnUnh4OU11MkFIb3ZqRGVPUWdmWGtITm5uUFdtMXNOM092OTZaUVlxSGVLM3JOOVQtMGUzMDJ0TTVRT2s3eWZHcE9nR3FBWmNKcUllZzduRFRfTk5KUC0zRGhlNEVQeWhlOVVmLThkb2dm?oc=5",
+      "fecha": "2026-12-09T23:05+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
       "clasificado_por": "reglas"
     },
     {
@@ -36,6 +69,17 @@
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeFJ0OW05S2ZiSlZFejhfODBzOHNKT3JzS3QtTVppbFpDbjNkdnl1dmx2WjFwM2laWEJESllLMUxBaFdaYUZMVGpHY3RkZmI1cEV1cTRidFVNMGIxdFBPWUhJMmRyeEpJajFCUndzMVoyak8wbXh3T0RPcHV3SG9RYl90VktDYjQ0bWtMdG9qTE1IOGxvZ2hEdVZTcE9iWXhqZjZsTFFxMUpXWFNTQ1JHOHZESlZfWDdIWXVJRFhBeUJKTGJHSXhKWg?oc=5",
       "fecha": "2026-12-09T22:57+00:00",
       "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "70a2efbc91a2",
+      "titulo": "Cisterna de combustible se incendia y bloquea el paso en la ruta Interamericana",
+      "fuente": "Soy502 (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM3AyN1ZxckNlcVU4SjU5Rm9wSnNDTEJIRHlTTjg4SUxXSUZCTjU1MS1LODNuODhXZlFfd29qaDZ5VUNjM2x4TnRMQ1ZVTEhQVG9JN3BMcDV1ZnBJSHVXcTJVREJNN2pOaE5rWUJZWDZBNDI5eFZIS2dDa2c2R2ZyektUdUVGcW90b1dIaEdZOTZSQQ?oc=5",
+      "fecha": "2026-12-09T22:52+00:00",
+      "idioma": "es",
       "etiqueta": "NEUTRAL",
       "razon": "Sin efecto claro en el precio local.",
       "clasificado_por": "reglas"
@@ -508,50 +552,6 @@
       "fuente": "Reuters (vía Google News)",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5",
       "fecha": "2026-12-07T20:19+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "fc74272b81c9",
-      "titulo": "Diésel baja Q4 en 13 días: estos son los precios de los combustibles este 7 de diciembre",
-      "fuente": "Prensa Libre",
-      "url": "https://www.prensalibre.com/economia/diesel-baja-q4-en-13-dias-estos-son-los-precios-de-los-combustibles-este-7-de-diciembre/",
-      "fecha": "2026-12-07T20:08+00:00",
-      "idioma": "es",
-      "etiqueta": "BAJA",
-      "razon": "El titular apunta a precios más bajos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "ae2d907dec1f",
-      "titulo": "Nigeria jet fuel export earnings more than double in Q3, stats office says",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcEExdUN2a1lmR3EwWHhkdkxIUDFxWTF4LU1LRFBZeGxMNjVjNUFMbmZGN3B4c2RqQWc1N3g4Vjdrc0NBSDRfMlhwVnVFc0JrUGkydEcwVWRablE4MW1IQ29vMzJ3Y1NXNVptdDFZZHhNb3hFNW03Z1UyRklJVm83YnZCUGptSVByc2VYUS1WdDNHcnhKNXJUVEFBaVBRbWVTLS00NHJSUnJ6a0xmd3NhZGJsbDBOZmt5UlpB?oc=5",
-      "fecha": "2026-12-07T19:10+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "ae286969d057",
-      "titulo": "How Qatar’s Latest LNG Deal Fits Into Trump’s New World Order",
-      "fuente": "OilPrice.com",
-      "url": "https://oilprice.com/Geopolitics/Africa/How-Qatars-Latest-LNG-Deal-Fits-Into-Trumps-New-World-Order.html",
-      "fecha": "2026-12-07T19:00+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "d37dff2e1b38",
-      "titulo": "Iran says four oil tankers hit mines, caught fire in Strait of Hormuz",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMTF4Wm9JVnVjMWJ4c3VBWm5UMzduMVpPMUkzRnZsVVRSbHlTTmg2S191cUJ1cXhSWnRXdGlscWxreFluMG1OSnRzWmtuaERRVUJkMzdsRGhCNm9mcjQ5dG9xX09ldGlfLWxfTjIwMlVvT1h5RHl0Zm83cXdoM1ZjTzBHdWpWRjNKbXIwRmtBcV9fMUVwYUhlLWhUdTVVSTY2ZS1DbWtmSQ?oc=5",
-      "fecha": "2026-12-07T18:09+00:00",
       "idioma": "en",
       "etiqueta": "NEUTRAL",
       "razon": "Sin efecto claro en el precio local.",
