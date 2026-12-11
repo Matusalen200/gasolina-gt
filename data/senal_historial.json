@@ -481,5 +481,12 @@
     "tendencia": "baja",
     "veredicto": "Espera, va a bajar",
     "cambio_estimado_q": -0.6
+  },
+  {
+    "fecha": "2026-12-11",
+    "puntaje": -53,
+    "tendencia": "baja",
+    "veredicto": "Espera, va a bajar",
+    "cambio_estimado_q": -0.6
   }
 ]
