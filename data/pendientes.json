@@ -238,5 +238,29 @@
     "url": "https://lahora.gt/lh-economia/mherrera/2026/12/07/gasolinas-acumulan-bajas-de-hasta-q12-83-y-el-diesel-q6-12-tras-subsidio-y-exencion-de-impuestos-now/",
     "detectado": "2026-12-07T20:51-06:00",
     "avisado": false
+  },
+  "2026-12-11|superior": {
+    "estado": "pendiente",
+    "producto": "superior",
+    "fecha": "2026-12-11",
+    "valor": 28.49,
+    "antes": 39.81,
+    "salto": -11.32,
+    "fuente": "TV Azteca Guatemala",
+    "url": "https://tvaztecaguate.com/nacionales/2026/12/11/asi-amanecieron-los-precios-de-los-combustibles-este-viernes/",
+    "detectado": "2026-12-12T00:25-06:00",
+    "avisado": false
+  },
+  "2026-12-11|regular": {
+    "estado": "pendiente",
+    "producto": "regular",
+    "fecha": "2026-12-11",
+    "valor": 25.99,
+    "antes": 38.81,
+    "salto": -12.82,
+    "fuente": "TV Azteca Guatemala",
+    "url": "https://tvaztecaguate.com/nacionales/2026/12/11/asi-amanecieron-los-precios-de-los-combustibles-este-viernes/",
+    "detectado": "2026-12-12T00:25-06:00",
+    "avisado": false
   }
 }

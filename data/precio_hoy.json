@@ -1,75 +1,75 @@
 {
-  "actualizado": "2026-12-11T00:28-06:00",
-  "revisados": 14,
-  "nuevos": 0,
+  "actualizado": "2026-12-12T00:25-06:00",
+  "revisados": 10,
+  "nuevos": 1,
   "ultimo": {
     "superior": {
       "tipo": "promedio",
-      "valor": 39.81,
-      "t": "2026-12-08T01:00+00:00",
-      "fuente": "La Hora",
-      "url": "https://lahora.gt/lh-economia/mherrera/2026/12/07/gasolinas-acumulan-bajas-de-hasta-q12-83-y-el-diesel-q6-12-tras-subsidio-y-exencion-de-impuestos-now/",
+      "valor": 28.49,
+      "t": "2026-12-11T12:50+00:00",
+      "fuente": "TV Azteca Guatemala",
+      "url": "https://tvaztecaguate.com/nacionales/2026/12/11/asi-amanecieron-los-precios-de-los-combustibles-este-viernes/",
       "n": 1,
       "fuentes": [
-        "La Hora"
+        "TV Azteca Guatemala"
       ],
       "apoyos": 1,
       "nivel": "sin confirmar",
       "discrepan": [],
       "confirmado": false,
-      "respaldo": "⚠ Lo dice una sola fuente (La Hora)",
-      "fecha": "2026-12-07"
+      "respaldo": "⚠ Lo dice una sola fuente (TV Azteca Guatemala)",
+      "fecha": "2026-12-11"
     },
     "regular": {
       "tipo": "promedio",
-      "valor": 38.81,
-      "t": "2026-12-08T01:00+00:00",
-      "fuente": "La Hora",
-      "url": "https://lahora.gt/lh-economia/mherrera/2026/12/07/gasolinas-acumulan-bajas-de-hasta-q12-83-y-el-diesel-q6-12-tras-subsidio-y-exencion-de-impuestos-now/",
+      "valor": 25.99,
+      "t": "2026-12-11T12:50+00:00",
+      "fuente": "TV Azteca Guatemala",
+      "url": "https://tvaztecaguate.com/nacionales/2026/12/11/asi-amanecieron-los-precios-de-los-combustibles-este-viernes/",
       "n": 1,
       "fuentes": [
-        "La Hora"
+        "TV Azteca Guatemala"
       ],
       "apoyos": 1,
       "nivel": "sin confirmar",
       "discrepan": [],
       "confirmado": false,
-      "respaldo": "⚠ Lo dice una sola fuente (La Hora)",
-      "fecha": "2026-12-07"
+      "respaldo": "⚠ Lo dice una sola fuente (TV Azteca Guatemala)",
+      "fecha": "2026-12-11"
     },
     "diesel": {
       "tipo": "promedio",
-      "valor": 36.75,
-      "t": "2026-12-08T01:00+00:00",
-      "fuente": "La Hora",
-      "url": "https://lahora.gt/lh-economia/mherrera/2026/12/07/gasolinas-acumulan-bajas-de-hasta-q12-83-y-el-diesel-q6-12-tras-subsidio-y-exencion-de-impuestos-now/",
+      "valor": 34.39,
+      "t": "2026-12-11T12:50+00:00",
+      "fuente": "TV Azteca Guatemala",
+      "url": "https://tvaztecaguate.com/nacionales/2026/12/11/asi-amanecieron-los-precios-de-los-combustibles-este-viernes/",
       "n": 1,
       "fuentes": [
-        "La Hora"
+        "TV Azteca Guatemala"
       ],
       "apoyos": 1,
       "nivel": "sin confirmar",
       "discrepan": [],
       "confirmado": false,
-      "respaldo": "⚠ Lo dice una sola fuente (La Hora)",
-      "fecha": "2026-12-07"
+      "respaldo": "⚠ Lo dice una sola fuente (TV Azteca Guatemala)",
+      "fecha": "2026-12-11"
     }
   },
   "cambio_dia": {
     "superior": {
-      "vs_fecha": "2026-12-04",
-      "q": 11.42,
-      "pct": 40.2
+      "vs_fecha": "2026-12-07",
+      "q": -11.32,
+      "pct": -28.4
     },
     "regular": {
-      "vs_fecha": "2026-12-04",
-      "q": 12.92,
-      "pct": 49.9
+      "vs_fecha": "2026-12-07",
+      "q": -12.82,
+      "pct": -33.0
     },
     "diesel": {
-      "vs_fecha": "2026-12-04",
-      "q": 1.36,
-      "pct": 3.8
+      "vs_fecha": "2026-12-07",
+      "q": -2.36,
+      "pct": -6.4
     }
   },
   "diario": [
@@ -274,6 +274,12 @@
       "superior": 39.81,
       "regular": 38.81,
       "diesel": 36.75
+    },
+    {
+      "fecha": "2026-12-11",
+      "superior": 28.49,
+      "regular": 25.99,
+      "diesel": 34.39
     }
   ],
   "tope": null,
@@ -1011,18 +1017,22 @@
       "titulo": "Gasolinas acumulan bajas de hasta Q12.83 y el diésel Q6.12 tras subsidio y exención de impuestos",
       "extraido_por": "reglas",
       "salto": true
+    },
+    {
+      "t": "2026-12-11T12:50+00:00",
+      "fecha_dato": "2026-12-11",
+      "tipo": "promedio",
+      "superior": 28.49,
+      "regular": 25.99,
+      "diesel": 34.39,
+      "fuente": "TV Azteca Guatemala",
+      "url": "https://tvaztecaguate.com/nacionales/2026/12/11/asi-amanecieron-los-precios-de-los-combustibles-este-viernes/",
+      "titulo": "Así amanecieron los precios de los combustibles este viernes",
+      "extraido_por": "reglas",
+      "salto": true
     }
   ],
   "sin_precio": [
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbGoxSGNaLWJUWlFHNm1yUlk2X0tIQ3ZvOEJwMUtiZzU2QXczZkoyUXhMM2p3VUF1dS1fMlp5aTZTMUQ4RWJkVmZUTmpDeFBkN3huSjY4STFLN3BXYjlqZS1yVFZ3ZG9nbm00TDBXOWVmbDNOZkQ5eUp3eVdtRkI1SjNhZVJqQjVxc0VnYWNaX0dqaXRQdHMwZWRtMmFpYy1jUWdUV25TNTJKNWZ1YzFZcEFxR0RKZldsb2JSVTJRbEx4aWgya2RfTTkyZXc?oc=5",
-    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcGRmMjl3Nm9CSVQ3eldPQ1NkQ0duU2d3VnlIN1BGRXdpMnA2cXdDYWJUY0xPQUQzQ1phOGM5aGhDTnVKbTB0cFE1NkhGM05xM0ZuRV90ZEIyMTh5MzhMc0NlTFFXUUZXbW9yVDZmQXh0RnpIazJxcExuTll2aGF0TWZyMWtBVEVDVmVuTUlPcnpIWDFCWHVfWEVDYzBkVFNZU21XTkpMSUZrZUo0QzRXX2FVSkE3VGNNNUlOakEwbDQxTkxTMHB3b1c1TWEwcUJrOWxvUl9OR05TSzdxUWExMG9DWmZ2U1MyMzZ3ZVl3?oc=5",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUXhUOTZaaWVzRW1EN0d6NENObVE2SmxIRkZGdTA3OXBRaGt2NzdlRzJnSkwzUS1QMG9TckhIU2hsU3hwM2JfVmxtLVFLVWdibFlXT2ItajBaMmszNVpqcGxTYVItdlJQMy10VnAwZGFwVjIwRlF1aTVOVUhNYmJSOHRfMnc0QVJENjVnZ20xTQ?oc=5",
-    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ2sxTEw4UThQbmlXLXRZMmkxdHQ4RWF6QmZzZkNoVnBUVlFkZ3NwU0FiMzNaT1g5WFVmTUlnc1hDSXFSM3NkekRxLVJkRVhJQVpEcVVWcDhqWW1GbS1ySXNVclNURWpfcERfUFBXNXJPUkNuR18tN0JHeVlxSDFIcE91R2dTeG0yeDZqdjh1b1JJTHBiclc5WEFkX3lOWXJGQnZpZGs5Z3J2bTVtQ0F6TEhOWE94ME9xZktTWmRFMmtucUttT0xLVldNa3FlczhqcWdPTDJB?oc=5",
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYmxYRzNFQ3ZiVUR5TWpUaUVqdTRlVzVKdmhyem9vZTlxZjFRVlItQ1N5SVg4Ym1YZVAwUFJWN05XUktKZURqSmVob0F2aU9IT0Y0RUhjYVp1TEY5OTJ2MzNlaTdhdUdKczUtR0syZExZOGNid2lnMmZ4NGVUQVJhQ2JMQWV3ekxsQ1ZkRlB3ZnE5aWc0NFlGZFNFb2ptcEtXR0tQSWZCc283M1dUVm9NdUZjMDJYQlhqSEZkOVpQb3VveGMtemF1bzdyZw?oc=5",
-    "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOGc5V1FOVll6cjM4Y1JadlZSd1dNUkdfUFlEbnBjVXBxVUdrT1ZwRWxBSnAwVG9fazcxQURQNkZXWFlMWVJVaTcweTIzTEpJbW80cGRQX1BwdGhRWE80bFo1WlYxUVQwRDBBM2V6MExIWVVORWNpbFd0a0ZIMWlMbEVtVXAxcVhjU1ZrSGhncy1FV3BjRTlZZ1VfdmF1ajh2MkVvc294UXhJUlptVkhNZkU1ZmtKaE11dng4WDB3c2ktXzJIdzZvVl8zTHNoUVhpUW1OVlJwbk5RRlBYRm5qQWQzYXJrMXVCeHN3Wkc2Q2RYQWJCWDJvN9IBkwJBVV95cUxPLTB4Z2hBVzRhaXNrNGhKNVByY1hPbktkTVlEcEV1UExYY3VSV0RnNzVsMzRyUU5tUEFJd3BRSUtCVkNVeTlBYnI2anlXM3p1UWI5bXJnR0FzSHlYZ1NpZHBrcnhWLTJDcEdmYUVRT2Z1S1BuWkg5RUFkWGdjSlNjcXJWdmdqWVdsakxqN1cwSHNCOUxvWkpETHAtYklqWWhHSjliWEZsOE1VQnFGdDhDUkNLWUpfQlVhdmNKSE5JR0NjcGoyd1JiLVZ0akxFNnFFT0RXUEFxbnRfeFZDRHFQVFhtVlFtS0pSMUxiekFmN0VnT05ZcjdxLXJRYkkzdFVLcmJZdTVhRkswSURHVFFxUXA1QQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0hJSVhnVjcxd2tob3Z1cktIQ0FNc3kzdVR0d21feVc5TUJVNTkyMVd4djVzeUFKWmFVZWxhU0xsT3NNaS15UldtdEYxMVF0bGhkMkhla21vMFVxY3RlRGNmck9kbUhmdFVEVDI2NzNqSkVKWjFVaGp6M1g1LW1aMjFsZ2hwTVB5Tkw0QUlVZWZCcndyX3JkM21hcnM0WHdrZEFRVFFfSVpNbmVBOHB5c01sdw?oc=5",
-    "https://www.lared1061.com/posts/el-combustible-podria-definir-si-aumenta-el-pasaje-extraurbano-en-2027",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdm9QSDdhWjRDTFlqcUJYREIyZW9UVHhpc2dDTmUxd3VBUmtyaENtSTVZbndLUUtGRzRMLWtIREV1b0ZpcjktcUxVS01DZ2V1Q3M2OVpNV3lYOWZ1ZjNlaEhLSl94c3RGM05QTnRQWDB3LVVBUnVQSk1oZ1JRbEtfX2QyLURFSWVxZ0ZlTXh6OG9ab1pSYURiZU5kUHl2UnU0dHlqbjVKc2hmUmdjR3UyN05HWQ?oc=5",
     "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQR29OMTItX1JXNHFSMVNRbjRaVTNxN3BvRXZTOTFIMVFtUVAyeTBjUzFiaThfVmhCVlUxWWJFLWl3Q1pfQzNwTGhrUG55dkdibS05RmEtSndVNjg0T05QckdFdHdWUVRIMTdNSWlXeXFESURnaHVNQXlBQzB6YW5YWGhnVmUzdzZOR2tudHk1UlF4ZjRyQ1VPandnc3A5RGZzblYxcm96OHFLbXlIWDlIX2xBUmRsekVQZDRXZG5URWRDR3AxbzNwalhKdndkVXB5OTktYnJSc0dyUVBMd0U2TkNZa3Y0V0h6SkNZSW04cTFrVFg0ZlJ0WHBMaw?oc=5",
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOU5XOTVGSDJ1aFNCckxNUmNBekFDcWJqMG1FaTUwM2daZVAxVWZwc0dnWFExemRWRTZ5YS1rU3ZHSl93VnNGU2l4azZHRDRxdzF5OVk5MVpZSzQ1bnFWZ1g0eV8yV2ozMUEtU0RpQmhnWmwyMl9sV2I4YWhXZFJXUV93X3ZVU2t3OGh4TTVoYVhET3VjNV9ERTJibE1kYUh3R0N3MlZIeXgxOVFzczVhMU15VEJfVzlwVTdodjRwRlhkSzBoM3dseHBVdE8wYk42Z0VpQUN4UVppd0t2ZmJBZg?oc=5",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSVJCVDNGSnFvUVBNWXNzaHdqaml3eFZYanNyVFhlNkZNQ2VxcEN4QTAtRmdZeU9URnE2X1kwQ3htV2pkajAtZlkwMzVadDJJRG96V0hXeTZqM1BabmlwNGk1TlNjdkZmLS10VGoyYmFsOU8wdW1oMWZuQ2puMWhrMjJseFRqRk5aNElJamJHUmxJR3VwNXhhaDlDOWh0QkN2YzhjNlRZN3FVcU5OQnc?oc=5",
@@ -1313,6 +1323,15 @@
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSmV5c2k0b1lwYTRFMHVYNU9IWk5XeDljeEY0QVNBZW5Pd2plQjhLUXFJMTFnMFBsSUMtTUtRUlZLQlYySnBLb2oyMzNOeVNsZWpzQ3pHUDRzOHNJdnRwcGxyZkJ6SEJUdlFSazJaeU83cF9OZExjWmFnT1huYkJsOHc1Q0xvQ0NvUWRTVGZnbkVtY0VPYnVzRTJEVW5Kd2xHSHctaXln?oc=5",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYWNUWHNmZkZGMlUyXzVsMGdFZENBd3ZnZkZzMVRiY0pXV0lnbVFNd2FVVE5kOTY5enlaalNzV0pvMVp0NnVEOGdxRXpSOFN4eWdtWVo0TE9lMHdla3FuN0oxR2RyeF9PeTJEUHhsSnN2aGt5SWlYT0xua25rS2oxVzh5UkJ2TEpZSG80?oc=5",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSEZjYml4eDhFckFwMVh2MFhZWE5ZQWMwYlJUcUQ1SDk0eXpTbmRCN2JCdEU0d1pnVDBoTXI5MkswZnFDQWZjUy1rYWQtdGF6ZkdiOHBJWFdDaWQxWEFqTWtDQjIyei05VVlJdkRWWmR3RWlWcGR1Y1M0cjR3UUQ1OEpWY2lQcmtwejFKTXozREh2SmI2cWZMOWtMNzZKNm5sVUNldHQ3ZUVhZnIzM29JSTdZRmJrQ1NSWFE?oc=5",
-    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZ0NGRlN0RUFES1hseVF6VVNSX1FKV1lZUnNMekFtSEJDNzdKVVVXeUlmdnYxUVozTThEUmxsc1hUTVExOHRPZDhMb1M3T2drTDhkdkdQVThjdmRDUF9rWFlnN0dZNmRVODhiM0hhbGVsV2NQc2hqcjJGeDJ5QU1YbVlYa0xmUV9GTXdxSEVIMDZiNldZYzR6T0VDRGFvQzgzbGVFOE81RlZ6YUtDcnZMVG9PSlMzOGo0Mks0SkwyS1pDRW94QndOdUtxYVZYT1ZXYm9kNkVR0gHwAUFVX3lxTE9idTJyZHRodmU4RzJZdjRLNE5ZS01NMHRuS0FHV2dYWDZfN1JKX3U1RnNBdW9sVGVLeGhsc011aEkyVjV6amk3YmE3eDRGUTU5NjViOXZaMXppbDU3SUZmOG1LZjJIeXpPNmEzZ2xpQWhpR1J4eVpoVGR0bU9BUGUwUDI4LWJRbkdHNFpEVUtKMUxObnVkajJvcHpRQW9RMVdXTTdHY3poRE44SlBuUjE3UU9JNjVvcDdnUkctOHRxbUhWMjJYbDNrSmpOSXNiUWp2RkhfUlZPMnVOMF9KV1pESVlqLTlBb1hUV0xtYzhOcg?oc=5"
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZ0NGRlN0RUFES1hseVF6VVNSX1FKV1lZUnNMekFtSEJDNzdKVVVXeUlmdnYxUVozTThEUmxsc1hUTVExOHRPZDhMb1M3T2drTDhkdkdQVThjdmRDUF9rWFlnN0dZNmRVODhiM0hhbGVsV2NQc2hqcjJGeDJ5QU1YbVlYa0xmUV9GTXdxSEVIMDZiNldZYzR6T0VDRGFvQzgzbGVFOE81RlZ6YUtDcnZMVG9PSlMzOGo0Mks0SkwyS1pDRW94QndOdUtxYVZYT1ZXYm9kNkVR0gHwAUFVX3lxTE9idTJyZHRodmU4RzJZdjRLNE5ZS01NMHRuS0FHV2dYWDZfN1JKX3U1RnNBdW9sVGVLeGhsc011aEkyVjV6amk3YmE3eDRGUTU5NjViOXZaMXppbDU3SUZmOG1LZjJIeXpPNmEzZ2xpQWhpR1J4eVpoVGR0bU9BUGUwUDI4LWJRbkdHNFpEVUtKMUxObnVkajJvcHpRQW9RMVdXTTdHY3poRE44SlBuUjE3UU9JNjVvcDdnUkctOHRxbUhWMjJYbDNrSmpOSXNiUWp2RkhfUlZPMnVOMF9KV1pESVlqLTlBb1hUV0xtYzhOcg?oc=5",
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTEdJTWNCckI0VkhhWmFKMG5hVW9tbjZYOUVUMzlxTzhpZjliS3c4WnlVanhKM1BrTHZDc0pEcmFPYjQ3R0h5ZU9YMkhUbktmVDdtUXpZa1VkbXpOcGxuNzJKTTBHeW5nSW5CNUUzRDZpSndDTkRlRjI4MWQ3N2prbHJfY3JFNXdodUFHWnhuOWFrQmxuOEY1SXc4ZkFxZ1JLYXE1QzZmMTVoVU40OGlyYVVFN096RHVza3FFUVRXU2FxWS1iX2dnUWhsNXFOVzkzRnEzWmNpejRfQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaHJtRXdGcFU0bmZzTFNCRnc5TmNzbDN2VXZZX0duellSSVVseW8yeE93bko3Q05KNGZOUjQ2cDAwTmY4SWFyU05OaVdxMGt5QUhUMF9MMXBHYXNoOFpXRHlEVjlUT0pLV3FHU2hOeUYzbnRseFp0NVhpcDRiWVpzUDZfRkh2T2lzQUhBMnFkZkJ1OVZDM09VbkxwaHZVN1BlRWd5OFE1NEVzbTM1cXowUHRnQ1E2WjBLY0JBdUhKUlpyTk52b0FtT3dFVjFLLXo3RVlHalRsVlZocXZYTEhN?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcGJVOUhpcHFSMVFzUlFJM0FUZ21EY3FDODdfQTZTTEtQN0J1cmlRZUZ3TS00THp6bHZlNDlBQlBHQW0zTlFHOU1aNDQzYVgwUjNpd0RYbjNPVFl4MUo1MTBISm1Md1J0TWVSaGZWOUZiUEFNdFIzcGN6SGlBSlA2OEpDc0FhS3RLcEgwVUxvR1dYLUZLT0liUE1uTHNnU204TkpqOGtpNEQwRGJXR3k0QVRZNUJOQkNWN2hQdE1YQ1FCcG4yX3c?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcmh5bEpLRW9RMjI5NHRqT1d0THJSYi1hTHRDOUF1a0lOOTFpa1VVWTJPX1ZnTFNhLVFtNDhGYmtJTUJHcExJSUJNNTdSRzdXQ0VaM1RsOFAxS0ZLazJTb1Ruakx0VVJMcW9NeVZ1cnN0S0tkVnR4a05UWDZIaV92bVcyZ2NzbVdQdWJyaVRLM0VWbGlXNGVPaUdZSGZmNURTbEFYT3hwY0VzcjRINkE?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYlVWSkdmeVBJWTllZTNnM3R3bTY5T0txZkVJUXRwdzBNaWtaY2JtZlZ0ekVydkVNVTlHdlFoSUVsVy14cVBIX1laOGFjVVo3M1g4b0xfQ0luWDluUXBQYmczejRDUFBTd0IxSlVtd3hSTkdiT0IzanRmNF9IVlpBdEVGVVVZdVltcjZWQ3Vla3pfQnF5YUhVQzJGS2tYdXBjZnpvblh2ZGRiNVc2OEpSSWxKMmU?oc=5",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV1ZFRUh1ZlNST1NOMHlJTVhVZzZhN3hQNTZjZ3VZdnFZSHc3YWppQ3Rham5CTWNEYXR5X3o3REp5bzFrMy1OOGNVSDdtejlRSWxQbzk4cEZUaHBxMExNc1h3VzhBRE5aRVh2cS1DNUZpdWhDczd2dzB3T3FFQUdfdEZzTkFsZ3NMV3REcEJrMVdqNGFwNzBrNFpVX29NeUQwWU1scGRTSjBMY2M1X1gtT056ekFoZmRCS2VMaThUSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRnRZVDhkejBZSW05QkUwWXZub0tvY1VYU1REdGlzalR0ekdBSFNoYVlXckVKenZsOUpDakhuNVhCLXg3Z202QWRTNVVfQTluV3J0azVWZHpPYzBxdnc2NXpIcHFuUGRzVUF1V2NCbHMxM3BnNUxxdVFHcml1TWI3Rml0cWVKMlNWODZpLWFXWU5xWWt6ZG5hM2ZNb1F4bmJmZGhfOFNaUV8?oc=5",
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOc0IwNVRacXNLOWtpdHFZbzJzU19QcDVZOFhrSVNrcmhvTWxBZUR0SEEtSUVyZDg1WWlwMGVmZkJLQnZtZ3pjUmw1UXQtdWxoc0ZEcVRLXy03czZXMXdiU3B4QS1JN2prekFNcjFOZG5Bbk9pbU9aclJkc3Bmd1FDZDdiWU1wTGI5TTM5Z3E0WENldWZUelFCMTZWOUw1cjV6YkFsdkJKR0Y2cGhDZXNSYTF5WXBvd2pTeVNtc1YxRy1LUF8xTVpoLWZNN2x4cGtLdEh2cldIa1VyTndaMXRITXpPd2FWT3lmSlHSAeoBQVVfeXFMTnNCMDVUWnFzSzlraXRxWW8yc1NfUHA1WThYa0lTa3Job01sQWVEdEhBLUlFcmQ4NVlpcDBlZmZCS0J2bWd6Y1JsNVF0LXVsaHNGRHFUS18tN3M2VzF3YlNweEEtSTdqa3pBTXIxTmRuQW5PaW1PWnJSZHNwZndRQ2Q3YllNcExiOU0zOWdxNFhDZXVmVHpRQjE2VjlMNXI1emJBbHZCSkdGNnBoQ2VzUmExeVlwb3dqU3lTbXNWMUctS1BfMU1aaC1mTTdseHBrS3RIdnJXSGtVck53WjF0SE16T3dhVk95ZkpR?oc=5",
+    "https://www.lared1061.com/posts/picop-presenta-fallas-mecanicas-y-provoca-derrame-de-combustible-este-11-de-diciembre"
   ]
 }
