@@ -1,18 +1,62 @@
 {
-  "actualizado": "2026-12-12T06:26+00:00",
+  "actualizado": "2026-12-13T05:11+00:00",
   "nuevas": 40,
   "balance_7d": {
-    "ALZA": 3,
-    "BAJA": 17,
-    "NEUTRAL": 30
+    "ALZA": 5,
+    "BAJA": 16,
+    "NEUTRAL": 29
   },
   "noticias": [
+    {
+      "id": "dcd3480a16bd",
+      "titulo": "Airlines Face 18% Higher Fuel Spending as Cheap Hedges Expire",
+      "fuente": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Energy-General/Airlines-Face-18-Higher-Fuel-Spending-as-Cheap-Hedges-Expire.html",
+      "fecha": "2026-12-13T00:00+00:00",
+      "idioma": "en",
+      "etiqueta": "ALZA",
+      "razon": "El titular apunta a precios más altos.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "3a559f312749",
+      "titulo": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5",
+      "fecha": "2026-12-12T20:54+00:00",
+      "idioma": "en",
+      "etiqueta": "ALZA",
+      "razon": "El titular apunta a precios más altos.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "a1eb88813512",
+      "titulo": "Salario mínimo 2027: qué dice el IGSS sobre el aumento, la inflación y el empleo formal",
+      "fuente": "Prensa Libre",
+      "url": "https://www.prensalibre.com/economia/salario-minimo-2027-que-dice-el-igss-sobre-el-aumento-la-inflacion-y-el-empleo-formal/",
+      "fecha": "2026-12-12T12:00+00:00",
+      "idioma": "es",
+      "etiqueta": "ALZA",
+      "razon": "El titular apunta a precios más altos.",
+      "clasificado_por": "reglas"
+    },
     {
       "id": "054f0ef5f027",
       "titulo": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
       "fuente": "Reuters (vía Google News)",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
       "fecha": "2026-12-12T01:16+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "36ccffdb1818",
+      "titulo": "Texas OKs draft permit for discharging oil-drilling waste water in rivers",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3dkT0t1Y0VvNm1xZGhscXlQUUNSaEd6QURzbjBBdUNLWFhwN1pwOW1aRU1VYTZtQzAwdFhKMmxhcnBkbzROQnBzNUYwYTJKVEI2WTBlSUdTTmVOQ1NrNDV6MFJGWHd1U25Zbzd5cXNiQmJnSmpqQVpNVFNYaU5FV3NuR29IaTZseGpBTzFyY0swUTRxRkdqMmViRWZ1LVRzeXBCY0w2VWpGcUpZVm5xcmd0UVFsNXBSZFE?oc=5",
+      "fecha": "2026-12-11T23:45+00:00",
       "idioma": "en",
       "etiqueta": "NEUTRAL",
       "razon": "Sin efecto claro en el precio local.",
@@ -35,6 +79,17 @@
       "fuente": "OilPrice.com",
       "url": "https://oilprice.com/Energy/Energy-General/The-Harsh-Economics-Behind-Venezuelas-Oil-Comeback.html",
       "fecha": "2026-12-11T23:00+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "77616910cd56",
+      "titulo": "Colombia's Ecopetrol agrees to explore production at 10 Venezuelan oil fields",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYmpHSldON1NLMDlRSzlUNndpS0hXSnFXUlhjRWk4RW43c0F0enJBa0hkNVp4NzJvU1FXdU8zTzJ3c1dRbWFjbGpzTy0yNXMwRDRKcllwMTF5emdCcDFlN2JEY1EtTzl3YW5nQkFYZE1fWVVwZ1VGd3B2Y2pvNzhUcm9kZUlvWFBmaGhTWF9lckJPNnN2Z0psQ3ZzaDR1MFF2OUtFeU1hNkNsaXBoay0tekZkS1ljcmgyMnNlOFNnMA?oc=5",
+      "fecha": "2026-12-11T21:22+00:00",
       "idioma": "en",
       "etiqueta": "NEUTRAL",
       "razon": "Sin efecto claro en el precio local.",
@@ -140,6 +195,17 @@
       "clasificado_por": "reglas"
     },
     {
+      "id": "4b415f02b496",
+      "titulo": "Global diesel outlook remains tight for 2027 despite recent weakening, IEA says",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMkMzTmdDZFdhc0o0VDg3YjZYMXpmSWZ6cWxqSUxaOHRmVXFZQlVzQ3FJSXZDX09hTHJabGtRejVzWTRJem5mUzhJT1RPaUxQX0dwNDNSYjBwRGVKWVEwUWNYY2QwejdIVXlvdXI3SmZzTFRObGlFd0RWZS1SQ2NYUENEUzQ5Y3U1S2FNTVhtSjIwX3FrS0JEbnNMOFdjYlZQX3JOcm9wU0lSR3R3blhjRW4wNTZwT3Brb25wY1lxYUh0ME9m?oc=5",
+      "fecha": "2026-12-11T13:48+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
       "id": "57336fde2010",
       "titulo": "IEA Tempers Forecast of 2027 Oil Glut as Supply Dips",
       "fuente": "OilPrice.com",
@@ -234,6 +300,17 @@
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-as-Markets-Bet-on-a-Middle-East-Supply-Recovery.html",
       "fecha": "2026-12-11T06:15+00:00",
       "idioma": "en",
+      "etiqueta": "BAJA",
+      "razon": "El titular apunta a precios más bajos.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "3309671ce561",
+      "titulo": "Inflación baja a 3.75% en noviembre por caída en gasolinas y alimentos",
+      "fuente": "Soy502 (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYWNUWHNmZkZGMlUyXzVsMGdFZENBd3ZnZkZzMVRiY0pXV0lnbVFNd2FVVE5kOTY5enlaalNzV0pvMVp0NnVEOGdxRXpSOFN4eWdtWVo0TE9lMHdla3FuN0oxR2RyeF9PeTJEUHhsSnN2aGt5SWlYT0xua25rS2oxVzh5UkJ2TEpZSG80?oc=5",
+      "fecha": "2026-12-11T04:42+00:00",
+      "idioma": "es",
       "etiqueta": "BAJA",
       "razon": "El titular apunta a precios más bajos.",
       "clasificado_por": "reglas"
@@ -426,6 +503,17 @@
       "clasificado_por": "reglas"
     },
     {
+      "id": "5b2501405a62",
+      "titulo": "SK Innovation considers stake sale in South Korean refinery to Vitol",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaldNWUR2bGs1NFNsVE1xN2lBQ1pDS3VVak5odG9JbjZ3SGZmX3lGc2QyNjMza1d3Z1U3RGhYR2ROR0ROOWFhWmpGbDV5MTVROVptLU9COU8yaW5kcm5GNDNma3EzUFFGQjNxcTZRMnhLYUdtRVdOeWY3QThZR3Z3ME1VRE9mWkQ5QlhvdHVSeG1tUVNlZ2J4OEtvbTVHS3h1aW5UMG9fT2lvRlVMWDFNYmU5OUFRdDlrelE?oc=5",
+      "fecha": "2026-12-10T05:15+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
       "id": "b0ddece25f54",
       "titulo": "Oil drifts down on supply outlook, stronger dollar",
       "fuente": "Reuters (vía Google News)",
@@ -467,94 +555,6 @@
       "idioma": "en",
       "etiqueta": "NEUTRAL",
       "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "02d8782422b7",
-      "titulo": "U.S. Turns to Oil Traders to Keep Middle East Crude Flowing",
-      "fuente": "OilPrice.com",
-      "url": "https://oilprice.com/Energy/Crude-Oil/US-Turns-to-Oil-Traders-to-Keep-Middle-East-Crude-Flowing.html",
-      "fecha": "2026-12-09T23:00+00:00",
-      "idioma": "en",
-      "etiqueta": "ALZA",
-      "razon": "El titular apunta a precios más altos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "5181681b7c89",
-      "titulo": "US says California coastal agency biased against SpaceX, oil; suspends funding",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeFJ0OW05S2ZiSlZFejhfODBzOHNKT3JzS3QtTVppbFpDbjNkdnl1dmx2WjFwM2laWEJESllLMUxBaFdaYUZMVGpHY3RkZmI1cEV1cTRidFVNMGIxdFBPWUhJMmRyeEpJajFCUndzMVoyak8wbXh3T0RPcHV3SG9RYl90VktDYjQ0bWtMdG9qTE1IOGxvZ2hEdVZTcE9iWXhqZjZsTFFxMUpXWFNTQ1JHOHZESlZfWDdIWXVJRFhBeUJKTGJHSXhKWg?oc=5",
-      "fecha": "2026-12-09T22:57+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "70a2efbc91a2",
-      "titulo": "Cisterna de combustible se incendia y bloquea el paso en la ruta Interamericana",
-      "fuente": "Soy502 (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM3AyN1ZxckNlcVU4SjU5Rm9wSnNDTEJIRHlTTjg4SUxXSUZCTjU1MS1LODNuODhXZlFfd29qaDZ5VUNjM2x4TnRMQ1ZVTEhQVG9JN3BMcDV1ZnBJSHVXcTJVREJNN2pOaE5rWUJZWDZBNDI5eFZIS2dDa2c2R2ZyektUdUVGcW90b1dIaEdZOTZSQQ?oc=5",
-      "fecha": "2026-12-09T22:52+00:00",
-      "idioma": "es",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "b1109bd24f05",
-      "titulo": "Cisterna cargada de combustible vuelca y se incendia en la ruta Interamericana; reportan viviendas afectadas",
-      "fuente": "Prensa Libre",
-      "url": "https://www.prensalibre.com/guatemala/sucesos/cisterna-cargada-de-combustible-vuelca-y-se-incendia-en-la-ruta-interamericana-reportan-viviendas-afectadas-breaking/",
-      "fecha": "2026-12-09T22:21+00:00",
-      "idioma": "es",
-      "etiqueta": "BAJA",
-      "razon": "El titular apunta a precios más bajos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "8ae7d89c90cc",
-      "titulo": "Crude market likely to be oversupplied entering 2027, Centalion says",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbjdUUnhXVjdlYUtPem5ZOTdQOURwNmt0R0k4MzZkTlJCRXQtek0xckRoTUxSU1BoVVRfRnFhcVdtS1ZEM0lKOHdMVEVzb2lKOWpmdzJROEJpcXBGNHJSSlF0QnJRRnpuaVR5dnpZMnZ4dU1GblhmV0o0NWtWdHRaa0UxcTEyaFBJcG1ERmZnS0xORXRQMnAtSHFBTkhRWnhra05CNThIbzZzNFJFVEtxRWphZ01HS1k?oc=5",
-      "fecha": "2026-12-09T22:02+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "01fa6d43b8fb",
-      "titulo": "EXCLUSIVE: Shell in talks with buyers looking to restart idled Louisiana refinery, sources say",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWTNVbG9fOHEwY2ZWbGhldFNZVkxVTm5TMHJtdUhvcmdjc2hPZUlsbFpkeUpNR3FucTkxMlBLeW1CODl5XzRfNGVwZHVQamhaOXNza1kxV2FwVU5DVmdSTFBTV2xmQmxLOGtESzE4a0hoV0YwZHU2OVVleDhleU83b1FkakVwUXoyMVV3di1BYXd0Tk5xYXJiZzlKTldYWklJb3JtSjFYcXlBdmVBU1BIUFpfVzN3aVBOTXI5V1diaWIzUzdRNmhUUWU0SQ?oc=5",
-      "fecha": "2026-12-09T21:14+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "873c891c2ac1",
-      "titulo": "Iraq’s Pivot Toward Egypt Could Reshape Middle Eastern Energy Flows",
-      "fuente": "OilPrice.com",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Iraqs-Pivot-Toward-Egypt-Could-Reshape-Middle-Eastern-Energy-Flows.html",
-      "fecha": "2026-12-09T21:00+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "5382f4177bac",
-      "titulo": "Oil settles $1 lower on hefty US crude stock build",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
-      "fecha": "2026-12-09T20:29+00:00",
-      "idioma": "en",
-      "etiqueta": "BAJA",
-      "razon": "El titular apunta a precios más bajos.",
       "clasificado_por": "reglas"
     }
   ]

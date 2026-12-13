@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-12T00:25-06:00",
-  "revisados": 10,
-  "nuevos": 1,
+  "actualizado": "2026-12-12T23:11-06:00",
+  "revisados": 2,
+  "nuevos": 0,
   "ultimo": {
     "superior": {
       "tipo": "promedio",
@@ -1033,8 +1033,6 @@
     }
   ],
   "sin_precio": [
-    "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQR29OMTItX1JXNHFSMVNRbjRaVTNxN3BvRXZTOTFIMVFtUVAyeTBjUzFiaThfVmhCVlUxWWJFLWl3Q1pfQzNwTGhrUG55dkdibS05RmEtSndVNjg0T05QckdFdHdWUVRIMTdNSWlXeXFESURnaHVNQXlBQzB6YW5YWGhnVmUzdzZOR2tudHk1UlF4ZjRyQ1VPandnc3A5RGZzblYxcm96OHFLbXlIWDlIX2xBUmRsekVQZDRXZG5URWRDR3AxbzNwalhKdndkVXB5OTktYnJSc0dyUVBMd0U2TkNZa3Y0V0h6SkNZSW04cTFrVFg0ZlJ0WHBMaw?oc=5",
-    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOU5XOTVGSDJ1aFNCckxNUmNBekFDcWJqMG1FaTUwM2daZVAxVWZwc0dnWFExemRWRTZ5YS1rU3ZHSl93VnNGU2l4azZHRDRxdzF5OVk5MVpZSzQ1bnFWZ1g0eV8yV2ozMUEtU0RpQmhnWmwyMl9sV2I4YWhXZFJXUV93X3ZVU2t3OGh4TTVoYVhET3VjNV9ERTJibE1kYUh3R0N3MlZIeXgxOVFzczVhMU15VEJfVzlwVTdodjRwRlhkSzBoM3dseHBVdE8wYk42Z0VpQUN4UVppd0t2ZmJBZg?oc=5",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSVJCVDNGSnFvUVBNWXNzaHdqaml3eFZYanNyVFhlNkZNQ2VxcEN4QTAtRmdZeU9URnE2X1kwQ3htV2pkajAtZlkwMzVadDJJRG96V0hXeTZqM1BabmlwNGk1TlNjdkZmLS10VGoyYmFsOU8wdW1oMWZuQ2puMWhrMjJseFRqRk5aNElJamJHUmxJR3VwNXhhaDlDOWh0QkN2YzhjNlRZN3FVcU5OQnc?oc=5",
     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOVk1Mjluc0FFSUpXN2FBenFwR1VnUU1pdDE0V2ZRcVlzdnJTTzVJX3E2aTRHNWRIX1Z5NHZFWVVoekZKUEdxVkxhQzlJc2RYTXE1MnFoWHdzYjlwR2VBLW9KbkVtM0ZBZ0RqOHJUSm9Wd2dUV2xiN0Q3dktscXFRQkxwOERvYzFqOUlMd3YwckVHTzd1X0h2dTdpenlBMTNDUUt4bFcyY0NiV19seERRZXpHalR2SjVZVlRiU2tXU0QyVVlwVUlFaTloNElCam44MnlkNG1aYzDSAfMBQVVfeXFMTXl1SXhHcmRnUU5qb3FpbC1SNzhFWElnZkNmallNbXRHWWtjMUdpSlFfVC1BTHFvY25SVXVSYVplV19RNlNYdnRmcUJNQ1JvQWJvaHVUSjBfbjRRTUhWSlhPRFRzTEhmRk92eWpRLVh4cHhJanlKeTdtV2MxSkFtNnNDTzhkTFpyWHlxdmM0LW4wOWR6V3BVSF9EMmw5OTI4V1lqQmNjcUlXc0s0NWJhSWhYOVRDUzRlTnctai1WbTI0Y1U0Yzh6d3psZVc0MEZLTnJ5aUViVTVBd0syQTZIN2hnMG5wZy02VmVlVFZrRk1Ua3Br?oc=5",
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUVlUc3lScjZnV2V1SjJ0N0tuR1JIV09UQ2g4YU9OeXZZZ29pWUZHWXRCNG1LTnhxUXhueVctb3dOUlkzdlFrUlJhWE1lNU1XTUY4XzNjR1hOMUc1NktDbWZ6YmJzdjd5Y3dGYWxKMGFxb01jWWpCTlFtRHF2aFpremtIZm94RmZXVkdFVElld3BMRzVJU3ZPWW9xa2dfQWJzdFFxX09ycTJkcHBYMmNNOTZPdGZlTDRoalJPNjN2alpXcDRYSXhVRmh5WUtxRTMxMXc?oc=5",
@@ -1332,6 +1330,8 @@
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV1ZFRUh1ZlNST1NOMHlJTVhVZzZhN3hQNTZjZ3VZdnFZSHc3YWppQ3Rham5CTWNEYXR5X3o3REp5bzFrMy1OOGNVSDdtejlRSWxQbzk4cEZUaHBxMExNc1h3VzhBRE5aRVh2cS1DNUZpdWhDczd2dzB3T3FFQUdfdEZzTkFsZ3NMV3REcEJrMVdqNGFwNzBrNFpVX29NeUQwWU1scGRTSjBMY2M1X1gtT056ekFoZmRCS2VMaThUSQ?oc=5",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRnRZVDhkejBZSW05QkUwWXZub0tvY1VYU1REdGlzalR0ekdBSFNoYVlXckVKenZsOUpDakhuNVhCLXg3Z202QWRTNVVfQTluV3J0azVWZHpPYzBxdnc2NXpIcHFuUGRzVUF1V2NCbHMxM3BnNUxxdVFHcml1TWI3Rml0cWVKMlNWODZpLWFXWU5xWWt6ZG5hM2ZNb1F4bmJmZGhfOFNaUV8?oc=5",
     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOc0IwNVRacXNLOWtpdHFZbzJzU19QcDVZOFhrSVNrcmhvTWxBZUR0SEEtSUVyZDg1WWlwMGVmZkJLQnZtZ3pjUmw1UXQtdWxoc0ZEcVRLXy03czZXMXdiU3B4QS1JN2prekFNcjFOZG5Bbk9pbU9aclJkc3Bmd1FDZDdiWU1wTGI5TTM5Z3E0WENldWZUelFCMTZWOUw1cjV6YkFsdkJKR0Y2cGhDZXNSYTF5WXBvd2pTeVNtc1YxRy1LUF8xTVpoLWZNN2x4cGtLdEh2cldIa1VyTndaMXRITXpPd2FWT3lmSlHSAeoBQVVfeXFMTnNCMDVUWnFzSzlraXRxWW8yc1NfUHA1WThYa0lTa3Job01sQWVEdEhBLUlFcmQ4NVlpcDBlZmZCS0J2bWd6Y1JsNVF0LXVsaHNGRHFUS18tN3M2VzF3YlNweEEtSTdqa3pBTXIxTmRuQW5PaW1PWnJSZHNwZndRQ2Q3YllNcExiOU0zOWdxNFhDZXVmVHpRQjE2VjlMNXI1emJBbHZCSkdGNnBoQ2VzUmExeVlwb3dqU3lTbXNWMUctS1BfMU1aaC1mTTdseHBrS3RIdnJXSGtVck53WjF0SE16T3dhVk95ZkpR?oc=5",
-    "https://www.lared1061.com/posts/picop-presenta-fallas-mecanicas-y-provoca-derrame-de-combustible-este-11-de-diciembre"
+    "https://www.lared1061.com/posts/picop-presenta-fallas-mecanicas-y-provoca-derrame-de-combustible-este-11-de-diciembre",
+    "https://emisorasunidas.com/deportes/2026/12/12/emiten-mensaje-negativo-por-muerte-de-padre-de-ditta/",
+    "https://www.prensalibre.com/economia/salario-minimo-2027-que-dice-el-igss-sobre-el-aumento-la-inflacion-y-el-empleo-formal/"
   ]
 }
