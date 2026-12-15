@@ -1,6 +1,6 @@
 {
   "estimado": true,
-  "fecha": "2026-12-11",
+  "fecha": "2026-12-14",
   "base": {
     "superior": 28.49,
     "regular": 25.99,
@@ -250,5 +250,5 @@
       "diesel_diferencia": 1.29
     }
   ],
-  "actualizado": "2026-12-13T22:21-06:00"
+  "actualizado": "2026-12-15T04:40-06:00"
 }
