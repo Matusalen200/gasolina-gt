@@ -11,17 +11,17 @@
     "noticias": 20
   },
   "detalle": {
-    "rbob_cambio_7d_pct": -6.26,
+    "rbob_cambio_7d_pct": -6.09,
     "usdgtq_cambio_7d_pct": 0.01,
     "noticias_alza_7d": 11,
     "noticias_baja_7d": 6,
-    "rbob_precio": 2.3403,
+    "rbob_precio": 2.3322,
     "usdgtq": 7.652,
     "tipo_cambio_usado": 7.663
   },
   "razon": "Porque la gasolina en Estados Unidos bajó bastante esta semana y las noticias hablan de subidas.",
   "redactado_por": "plantilla",
-  "actualizado": "2026-12-15T23:00-06:00",
+  "actualizado": "2026-12-16T00:24-06:00",
   "proximo_martes": "2026-12-22",
-  "fecha": "2026-12-15"
+  "fecha": "2026-12-16"
 }
