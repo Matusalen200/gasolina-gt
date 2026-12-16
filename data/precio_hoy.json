@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-15T04:40-06:00",
-  "revisados": 16,
+  "actualizado": "2026-12-15T23:00-06:00",
+  "revisados": 9,
   "nuevos": 1,
   "ultimo": {
     "superior": {
@@ -38,21 +38,21 @@
       "fecha": "2026-12-14"
     },
     "diesel": {
-      "tipo": "promedio",
-      "valor": 34.39,
-      "t": "2026-12-14T12:58+00:00",
-      "fuente": "TV Azteca Guatemala",
-      "url": "https://tvaztecaguate.com/nacionales/2026/12/14/asi-se-encuentra-los-precios-de-los-combustibles-este-lunes/",
+      "tipo": "otro",
+      "valor": 34.43,
+      "t": "2026-12-15T21:20+00:00",
+      "fuente": "Google News GT",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLTVVU0pYTk52NnNMaXJEVThjYVpaVUc1ODJXVkpGdG9XVzROenJ2M0lvYWFtYldlOUpSUWdWeXNtbnl2X3dac0lYQ3lwdi1sbE9vTmtLZ0lkQVNvOEhhaXdQajJncHNXQXVhalRuU19xT05wQUtXUE5uYmF1QkpyRg?oc=5",
       "n": 1,
       "fuentes": [
-        "TV Azteca Guatemala"
+        "Google News GT"
       ],
       "apoyos": 1,
       "nivel": "sin confirmar",
       "discrepan": [],
       "confirmado": false,
-      "respaldo": "⚠ Lo dice una sola fuente (TV Azteca Guatemala)",
-      "fecha": "2026-12-14"
+      "respaldo": "⚠ Lo dice una sola fuente (Google News GT)",
+      "fecha": "2026-12-15"
     }
   },
   "cambio_dia": {
@@ -67,9 +67,9 @@
       "pct": 0.0
     },
     "diesel": {
-      "vs_fecha": "2026-12-11",
-      "q": 0.0,
-      "pct": 0.0
+      "vs_fecha": "2026-12-14",
+      "q": 0.04,
+      "pct": 0.1
     }
   },
   "diario": [
@@ -286,6 +286,10 @@
       "superior": 28.49,
       "regular": 25.99,
       "diesel": 34.39
+    },
+    {
+      "fecha": "2026-12-15",
+      "diesel": 34.43
     }
   ],
   "tope": null,
@@ -1049,17 +1053,22 @@
       "titulo": "Así se encuentra los precios de los combustibles este lunes",
       "extraido_por": "reglas",
       "salto": false
+    },
+    {
+      "t": "2026-12-15T21:20+00:00",
+      "fecha_dato": "2026-12-15",
+      "tipo": "otro",
+      "superior": null,
+      "regular": null,
+      "diesel": 34.43,
+      "fuente": "Google News GT",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLTVVU0pYTk52NnNMaXJEVThjYVpaVUc1ODJXVkpGdG9XVzROenJ2M0lvYWFtYldlOUpSUWdWeXNtbnl2X3dac0lYQ3lwdi1sbE9vTmtLZ0lkQVNvOEhhaXdQajJncHNXQXVhalRuU19xT05wQUtXUE5uYmF1QkpyRg?oc=5",
+      "titulo": "Diésel baja a Q34.43 por galón en la capital: cuánto han disminuido los combustibles desde noviembre",
+      "extraido_por": "reglas",
+      "salto": false
     }
   ],
   "sin_precio": [
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BTHJnV1JqYXJiNGUza3h0bXZQUjJMVFRfMzhKWS1FLURXWWVSX003ZS15QkpVdDN4OFc5RksycURzcUIxOEg5MFZBc1ZNcFY0ZWdqSlFXVlItb1VxWnZmT1V4d1VIaW5pQmVSSU0yS0Y2V2xENGE2aA?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRUJIa3JJRkJjbjd4WnJodHZtV0hTQi1mMlFJS3c3R0hGOFBxSW83ZW1mNklONW1raFVyWTFVcnpqT3BkZUluRU5KU0hMX242cTNLYVB1SmREWlVuZUZzUU5SbXVlRU9qcERTZEo5LXM0YUl2c2FJaTh6ZXZ0bjFTQWZacDE5ZDNWM1QxUkxVODZZSlItNDFF?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc3VSX1F3M3dQYmJjVV9yTlJlZklORXpKQjRfNUYyV1h1RV9yWFhvRldudDJTRGN1UXNFMEtTM2ZzekptQ3hCT3Vra1BsWmhtT1ROanc2S3BBVm5SOHA1YmpBV2hUN2Y3cXZZV1FxUFFwZ0M0dHVTUVE4aXZhaklQbEptb3otSk80SThwTF9ORjZVdDJuZVJNSnNPUnE?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNmt3ZzNVRFdlRlAycmFYWW40cDhFRVhNS2dtbnJpaE9sa1BjRWtWb2FWZDJDeGlkTTdMaERicWVyanIyWGpodTJYX1ZhcGhUMTVsZWRLVi1raGs0NUNSTC1YWGt3Z2g4ZFg3eHdlOWhuQ1JwMm5TZElZZkJ5bGhSQmdwUkxxOUI3OGhB?oc=5",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUVBJY2ZtM2E1MWZIRlk1VHEwelozTlY4WnROYmd1ZWEwUk5Ib3VMVTlkTEFsYmdPeDdmSDBTeUl1RjVxeUV1Qi15SzM1V2dfemhzNjdoOEtLS2V3TTJ4aVhxMFpIQVoxLXVPaW05VHRISkt0STFPS2VYV0N5TG9UMkxoa0F4WlRJS1d3clA5SjBrWnBvYUFDUllDdkN3UEFaUGZ5bF9xaVlyd1NmcWZZ?oc=5",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSWx6V3hvOVR2SDRxUDYwSDU4cUg5S0JqYVBzUzJKdTFqWm5qcEhha3pJRE83U0Y2bE40SXVXZmpDaEItYXZaaEdCaGNFb3BDa1VsYnJWUEtYa3ZncG0tZjZ2dkpBTzBjTWE3TWxkbm9QSHhJYWx0VTVWVXFhS3BNcVpnbjdPbG10a3V5VHZKMzIwS2F2QXVwSEVJZktWXy14TTR3eHI5eTZLMC0tc3dyNnBNd9IBzgFBVV95cUxNcUNKQnE1RHQ4NHhmYmQ5WXhUVFBZSHZScWRKSVFZR1VIbUNiTFk5eGNjVzBNVVd6OWtSRG8zN1hWSzFfSGZCeWZ6MGtwYVpHSm9QZmFlUS1HNkxHYjYyQzR4QzQ1blpRSlNJcWRrVkdWem5xZl82aDZCRkhoQWtiZFlrOHQ3Y2VrX3U3aWh0MHZpVEtaalNRYjlEX3gySnNjX2xjelRpMmg1ZjNNYndvTWxPdm14cnRleGlhZ1d4cUhjb1ljR1paUUVmM0NwQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRmlKOGZkUEFQQlNPOXJWX1llLTBpYVB2cWZoNTg0Skk3dDd2ZDJxSndlNjQ4Z190bjVVa3ZUcWFIMzFZQ18weXdTUlFkTFRzODh6YWMzSFF2bzRvNmFDQzFlNkRrNWdXdmhJUkZNTHNoTTNJS0NUVDQ4R3RtS3Q5ci0tRkxGRWM2Ni00QmY1ZFA2OTAwQzhNSklR?oc=5",
-    "https://www.lared1061.com/posts/subidas-de-hasta-q2-y-bajas-de-centavos-congreso-plantea-cambios-a-la-regulacion-de-combustibles",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRUlTVEc0QkIwU2FXbUhlRlFGc3FIN1N5VEwzMFZPcERhczZCQzd1ZVcyN2NFVU5rekk3TkZEX252VEs3ZGREdjhIZFlEQjBDMTZYekkzQWVQODBJMUJhRFVDMUxIVVdWUnNSeVhLMlk4VmRPVmlBUE1oSjRLZXBOTTJQbVFQdEhDRlBUb1lRd2Jfc1l3UV9Qa0JCWU5jcEU4MF9PRXRjNTVodw?oc=5",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMmhaenlaYTZTSmVwWFZLQ2VIYjFVbm1GWWR1ZFR1ZTNZMnBjSzY5MnRVbHZDTFkwYnRnWkpYbm5mSWJZSWZMUENaVjFiSXZZc0NYckc3X3ZjVTktSEYtYWZHcUxsMXhzbHlmZF9lOWc0S05NZU8wS1BfVUNxQWpya0oyTVpWemRqNHdYclBWR3pWeWFfVGFhblBoeFpxemV1MndhUkYxZzlvbVh6Y0HSAa4BQVVfeXFMTzJoWnp5WmE2U0plcFhWS0NlSGIxVW5tRllkdWRUdWUzWTJwY0s2OTJ0VWx2Q0xZMGJ0Z1pKWG5uZkliWUlmTFBDWlYxYkl2WXNDWHJHN192Y1U5LUhGLWFmR3FMbDF4c2x5ZmRfZTlnNEtOTWVPMEtQX1VDcUFqcmtKMk1aVnpkajR3WHJQVkd6VnlhX1RhYW5QaHhacXpldTJ3YVJGMWc5b21YemNB?oc=5",
     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM2p4NW1GNTJKR0N2RnlqYzlSdHhNdEdzdWZWV3o2dm5DTC1adjdjb1FXV2hsVVhZNjlWTzVoWjNqVGVFSUpXLVkzZWZrOWp3UWRCS1FOZVpkQ0FEdnJqbUN2NHAtOFJrNUZuNnl3dEpYRHNVWElBTFF2WXEya1JRdGRMVnRYLW8weTVPSkhyODhObmtnTGg4ZUhYSGt2RVhOU0t6VVFEWmJSTk05M25rNDNRTTRlYVRPa2kyd1JOMHZ2QjY0Ym44Rm56bmp0SFdpS0pJT25ERWpwSzlSQ292Slg3UDBzZw?oc=5",
@@ -1351,6 +1360,14 @@
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcVVNR1EwUHJwam5YVmdUMGpPRTR4NGI0dTNLOUNEYjRyNmJLOGFBQnNsVnZ6TllUY0N2SWtQbnRaUlNqd1Zsa1pPZVlrMlk4M2xvTHl1SjFfbGlXTVBCVzVnTTRrSFFXRHdCMmIyTnV0blhFdmFWbWI5LUdTbzFkeE9uRElRckNlbmNUWEhDOWdUYVpYUDdlVnI0RmNmU1RWZzdRMUhxaDM2TVF2cGFCZjJZYzc?oc=5",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNDU2NVNXWXR1dmJ5VklySjExSzlqcmdveFdUS0dMZ3VOMkdmYUpwbzhvWnA2N2JaRmJKRUdLcDlNVDNzZUwxRC1yaWFNenZYcW1mdVo2SzIwSkpIQlFIRlQtNHRsb1hRa1FzSmJrZG5DUTJuNEpHOGRXSFVxRXYtNmxDT0FLLXB0ZDNsaThMT1BPcUFGN1N3?oc=5",
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbWVDaHhwbTRESXdMMmRYRjVRa1FORFVQTmJqTDZEX1NJUnAwWjRtY0RSOTZETHlsS2F3RGhXU3pXMloyVHFTY3Raa25yVk9KaGFxUERLVFpkWm5BZTlfQWxTTEprS3pSNHo4QnRfN3JMSWdYc2paT29DSnNqQ0ZzSkdSdldtR3FTejhXRGRoSTIwbVdidlhYTVlFQ093QWtNdTk0Z1FiMXBXZER0UHdGY1BLal9kOU02UWtJZDg5dnZESTRjbVBnZ0VzLTNaUklqa1VV?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZW5fRk5XZmRGSmZiWmJ2UnNUZG1oMGF5aTh1eHB2SENkNE02UzlGcVBmZjBRcHBqdlNPdWtWaTctSzdkcTZKdkhRZnZJeFBYcXRWTUVBR193Z2NPLVNwTVNMZkpuMWhMdm43eWtOcV9XYjAySm9LX2hjQkh5TkJONy1Hdktwbm5maU9lUGJSMkNtdFRKRHU0?oc=5"
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZW5fRk5XZmRGSmZiWmJ2UnNUZG1oMGF5aTh1eHB2SENkNE02UzlGcVBmZjBRcHBqdlNPdWtWaTctSzdkcTZKdkhRZnZJeFBYcXRWTUVBR193Z2NPLVNwTVNMZkpuMWhMdm43eWtOcV9XYjAySm9LX2hjQkh5TkJONy1Hdktwbm5maU9lUGJSMkNtdFRKRHU0?oc=5",
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMG5hclBaUzg5bWt5eTlqbGFVR0ozWjlVSTNLOHc5ZkV3MVZnVUlNMngzRlFhZ3Y0V1NEc0hWVEczS3hVZy14anY1ckhjY2dwSkZINy1tYXlpM2I5RVFBWjBVb1JFWE5vNy1qbTVkMnIxcVFKck9LMUhQeDdIYTJXOERPbWZuSGNwUnlmUW5xOVlDSFJsUmpqc0dwVUdWUUltX1V6RGtZY3ppam93NGJSdkZoa000TFpCU2xZSTBCS1BtNzdBRHpqcFdpOV9kdk55VWt6RldIVWtyd2hmRlhOaQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNHNIWGRSQ2JFZS1EMGdfV0d2UWpnMHNMZzJobUhha2VWaUI5aHEzY3F2YTQwM2E1aHYzR1BnbUZzWFdlOEd4VUVKdW5rZmx4QlpoUUY3Z0dOdXZVRFY1SFJuY1BOMERnWERCMjFvMzFBOUw3RzlMdFI0ODN4WUd4amVFQmNXSlVyQTFVeEI3TTlqVXE4SHU2alBvREh4SjZOQWVRSlBWRkVtWUk3cnM2ckhoNnRRcldSV2oyVjc0aXB0SWlkT0ZpY0tVcDEwb1FCQlE?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcGRSQWM4Zl9VSmpFZkk1eUVGeXZrWWZwcjJEUEFyOVJldXdxS0JPN3EwdC1jYjVvM2F6NHF0Vk0zd2dQTFY4a0VNODNOMWNsU2NkeXhMckZqSVdXUEdNX1hEWkp5QnV6dy1LTVRKUVhqSHJnQjVyUm1KNFEtcjF0UDU2ZTdYUm82d2VlWFRuTENsVnRBTmRVSTZ2QzBwSFUzcjVvemJzOGRmTWMwMEVrZFV2aHdGWEtOZkR1emxn?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN0pNVl9CdU8xdG9lSmhLSnhPSlFtSzd4S3BwSHd4NDNZMmlET0JfQU8tSElLOXdkUlo3eGo2TUs2dmFwb2RnbEZuWnlSYS1ZbjBDQjQwSy0wTWdNQ0Vmd1pkcm85bFRNRFBteVZhRVZhWG1CemM5N1JyZURyRUw2UFlNeUJNZVA2UTRlMnV2SmtYVEZOQmRXQTBLN0JieGtFZzAwRzZJU0tTTFAzeUNJVzVR?oc=5",
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdmlPV3VaWXFSeC1nYV9VTWNSSU9sRTN2bk5yalY3YU5rcFItNEt4UmdwZjBpRVEybF9tNDdYMUpzVXlxTFJzRl9qVVVHR0ZHdl8yb2JkMmF0NUl6NXhNblVhVnppT0tjSzNiYzVLc01Ddl9ZNlphaDllczdTeG14ZUpfZk9iMXBqc1ZkWWROSFFCVHNDT1prMUdsajcxa2o5WVBjd2YyTWxLaE95Q19LTDI5RFBZSy05VG9pVm0ySXdYa1NHNTJjellkc2VtSWtpUHdWc0czZy1YM1BXd2tESzRBX2E?oc=5",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOTA4S0JfbWVOQnBoRlBUaXZTUlo1YXNCZXYxUmNLMWFKcGlKWEUtck5KUm9sSWNyNVAydVdoNC1WRzlhS0pKaWo2U21WRFQ1Rnd1RVFZaS1BWHdnRTBPZ2Ezd3ZTTWlCcVpXemNBaEFBeS1qX2pROFAxdFc1Rk1Cam9BOVJyV0hoXzZZNzlZTG1oZnJDYTZoWmsxLTRvR3VkTTlGOWg3NndWRW8zUmxqQmd3ZS1HYk9UTGkzSHc0SjM4SDhLOGt4OVhHQ3pzZw?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcGxTb3BqU1FPa3pVbWpJbDdtYUwtOXNXdmVWeDdhUzRXbjFEbElmbHBxSzV1amxGMkZDcF9qa3luNjItRHJxMkJhWHNjMFdHd2hzemdFVkpocVg3Z1ZKMEw3eFEzUDRQUXQxT2ZFN0dvSDUwT0JFeU5laVJJY25aR0dIclpuYm8?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlkzZFAtUFVuRUhyWGcxNUIxMXpCdENZcU5KRlJ2S1RCandMVTRDTjNqYTU2UEpMYThsdk5kazQwU1lhOU55WlRGbkk1T1JyUzFPWkxiZ0dNbG5ZS3dPWm9oeTlHOUwtY09BVWhicTE2SU52Q08zZ3lVTy1oTDIzTDRUNTdpLXNBdmR0UThfQjJicC11MVcw?oc=5"
   ]
 }

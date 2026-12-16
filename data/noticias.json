@@ -1,12 +1,122 @@
 {
-  "actualizado": "2026-12-15T10:40+00:00",
+  "actualizado": "2026-12-16T05:00+00:00",
   "nuevas": 40,
   "balance_7d": {
-    "ALZA": 9,
-    "BAJA": 12,
-    "NEUTRAL": 29
+    "ALZA": 11,
+    "BAJA": 6,
+    "NEUTRAL": 33
   },
   "noticias": [
+    {
+      "id": "cd85ec244aa7",
+      "titulo": "Oil prices edge higher on US inventory draw",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
+      "fecha": "2026-12-16T02:05+00:00",
+      "idioma": "en",
+      "etiqueta": "ALZA",
+      "razon": "El titular apunta a precios más altos.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "824cfa2ff76d",
+      "titulo": "BP’s Record Earnings Expose the Cost of Its Energy Transition Gamble",
+      "fuente": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Crude-Oil/BPs-Record-Earnings-Expose-the-Cost-of-Its-Energy-Transition-Gamble.html",
+      "fecha": "2026-12-16T00:00+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "838976c249a3",
+      "titulo": "US Crude Oil Inventories Drop Despite Expected Build",
+      "fuente": "OilPrice.com",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Crude-Oil-Inventories-Drop-Despite-Expected-Build.html",
+      "fecha": "2026-12-15T21:58+00:00",
+      "idioma": "en",
+      "etiqueta": "BAJA",
+      "razon": "El titular apunta a precios más bajos.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "7075375168ff",
+      "titulo": "Russian Crude at Sea Hits Record 155 Million Barrels",
+      "fuente": "OilPrice.com",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Russian-Crude-at-Sea-Hits-Record-155-Million-Barrels.html",
+      "fecha": "2026-12-15T20:00+00:00",
+      "idioma": "en",
+      "etiqueta": "ALZA",
+      "razon": "El titular apunta a precios más altos.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "683bba192212",
+      "titulo": "Russia’s Fuel Dominance in Tajikistan Is Beginning to Crack",
+      "fuente": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Energy-General/Russias-Fuel-Dominance-in-Tajikistan-Is-Beginning-to-Crack.html",
+      "fecha": "2026-12-15T19:00+00:00",
+      "idioma": "en",
+      "etiqueta": "BAJA",
+      "razon": "El titular apunta a precios más bajos.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "37da8dcd689b",
+      "titulo": "Nigeria's Tinubu says NNPC, Chinese partners sign deal to revive state oil refineries",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLUlONURYTzhPZUtGcnVQb1JyRTlHeVlmN2VXbDRrMGNpMWUzenVmNUJiN3E2TEFZRzNMb0JaWmx3dGItYXFOWnFLLWxxQ0VPdnVLV2REczZWRU9VSEtkU1BHMkRBUDZyVHo2TTJ1NjFXUGZoZW01WUVra2QwQzd3YVQ1NlJrWEk5MVZySXdFOVpyUUxicFlZZFZhZktnR0JUM3dGNEY2blpOTlN5Q2pSamI4MXE4bVhXdW1LMHN0NktTSzItYm5QUVpSMWY?oc=5",
+      "fecha": "2026-12-15T17:29+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "c675622b9934",
+      "titulo": "Drone hits tanker near Iraq's Basra oil port, officials say",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQU9IclBSbzVhaXFNaHlzNGhWWm0yUGNfY3gtdTJOZkY1U21ENTQ0VjhuQ1hKWG53SVlsUjBoTjEwU0JXT01WUGFDb1hXOUVYM1Q2RVVCY25LNlRpWUQ4Y2pEdFNMNGtud0swWFdUQXJqa1JIWFBHb1ZPSEk2TjBxWmIzak8tRlMxYnpjVWtRZ3E2RU12LUE1alo2VFJhRVVfWHFuMkI1U3VoX0R3bjZNWDhQaHNnUlhaTE53?oc=5",
+      "fecha": "2026-12-15T16:47+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "a5a6574af2cc",
+      "titulo": "China’s Massive Oil Stock Build May Not Be Sustainable",
+      "fuente": "OilPrice.com",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Massive-Oil-Stock-Build-May-Not-Be-Sustainable.html",
+      "fecha": "2026-12-15T16:30+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "328dae5442eb",
+      "titulo": "Brent Buckles Under the Weight of 2027 Oversupply Fears",
+      "fuente": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.html",
+      "fecha": "2026-12-15T16:14+00:00",
+      "idioma": "en",
+      "etiqueta": "BAJA",
+      "razon": "El titular apunta a precios más bajos.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "111cb2be9732",
+      "titulo": "OPEC+ to set output quotas when security issues resolved, Saudi Arabia says",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOckFNWVJHZ0toZFNDbE54NjZVNy0wYkwtemFYZFdMNjNkQVZNdUlqOElZX0kwaHJCOExpNmQ4S0d1QXJtYUg3M2lrYTJLVG50T2RWOHJRN2wwb3FqTldaSEdMY1FDR2Y0eGFocWUwM0hiZEZhb3RiMjUtb1QtMW9aMnV1eFphRFZVek1Gb3Z0THJOV2l2QndsSGFKNENBUkZuZ2g3Zi02VWY3QmhOdjRMWDItWW5ERHV6X251TzE0SQ?oc=5",
+      "fecha": "2026-12-15T10:40+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
     {
       "id": "d08859d2c3e1",
       "titulo": "Oil Tankers Return to Hormuz Transfer Hubs Despite Mounting Risks",
@@ -27,6 +137,17 @@
       "idioma": "en",
       "etiqueta": "NEUTRAL",
       "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "7f6823de73e0",
+      "titulo": "China's November refinery throughput falls 3.1% as crude imports lift implied stockbuild",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNGQwdjFhdk1XZGZSZEZaTkY3aVVERnpWVkRPRVFfb1FUanhlc2pDRUppZC1pSHE4OG9BdURsaXBiX0NBTjFVY2ZDYms5eGNSejRWQjlKTHRfdGpuM284QnNpQlluZ0Y0N1hFbnNvVXNXdnlWWWVOdnYwTm10cVc1bW1HcFBwTzcxdjkwSk1rd0pwSHF3clc0blRsX01JX2RBMmhsTkUwTWYxNUxtLS1hOFFoRjh6bmNWbkQ4RU1Rc1c?oc=5",
+      "fecha": "2026-12-15T06:19+00:00",
+      "idioma": "en",
+      "etiqueta": "BAJA",
+      "razon": "El titular apunta a precios más bajos.",
       "clasificado_por": "reglas"
     },
     {
@@ -101,6 +222,17 @@
       "fuente": "OilPrice.com",
       "url": "https://oilprice.com/Energy/Energy-General/Who-Owns-Serica-the-28-Billon-Buyer-of-BPs-North-Sea-Business.html",
       "fecha": "2026-12-14T21:00+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "b479a4e9232f",
+      "titulo": "Tanker carrying Russian diesel, redirected from US, to discharge in Brazil, port data shows",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa2FoVk1WOEVDeC1lVFZPT2VwOXhuZ3lQN1h2YXNHTDZ3SVNtVUxrM0NjVnQ0OUFfWXJ1RkhOUG9QcmtmUmU5UUdseHkzbUZRNVdSeng0WUZva0VvUDEzX1RTTXBXSEhrN3k2c0hXY2JvcjVMRGtkZk5LQUc1Q21VSVMzbmF0b3VLbXNnUGFWdHFCbHU1N21SLU9FWDVqd3B2X1lGdUk3S0FfZGZfMDVjUW5wbHhOZmdmOG5aMGFkYm1sRmxOeWlXUg?oc=5",
+      "fecha": "2026-12-14T20:18+00:00",
       "idioma": "en",
       "etiqueta": "NEUTRAL",
       "razon": "Sin efecto claro en el precio local.",
@@ -189,6 +321,17 @@
       "fuente": "Reuters (vía Google News)",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQWhXcWNydDNIdl9Ld2l5WmJIRHpzV2wyOGtxVEU0NWdqZUI1N09lM2tST0h1MEFHdXZIanlzOWU0WU5LX1FHMGxQcmRaVmtILWpZR1VseE1ja2JBMXpwb3UwRFRqODFwN2xnRU1QejVjQzhGT2FwTWd5QUx0czRyU1V2UzlnUHF3T0dYU3IwTnpDaDA1QVQtQU9GWUJBVnJVbXY5RzZ3?oc=5",
       "fecha": "2026-12-14T15:06+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "264a1cd801c6",
+      "titulo": "COMMENTARY: Asia's fuel imports remain soft. Is weak demand replacing supply concerns?",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOT1lkQ1FlSk9VTlZ5Tjh3bEdOWFJIMTRoc1d4aWFXUmZFMTJtMFhtcFN5VFEwOWFRTk4yMWUxang0WmY2SHJOSjZOdVYwd2dVdlZZMklWa3NuTWFTdC00UWJLSUNOTUlBUUs2MGxjRThiQW9oa05hZ1ZDNTNodFNGWko0bVlfX3VtLVNoZldIcmd1NkVUZG5tcHB2RThGSE5sdWFtQ2V1VktFYWx4YlBGbjNyck9fSWJ2cEtwS0s4VTh1V1RjOXYxckg2TnFIem5raGdvdHVkRQ?oc=5",
+      "fecha": "2026-12-14T13:02+00:00",
       "idioma": "en",
       "etiqueta": "NEUTRAL",
       "razon": "Sin efecto claro en el precio local.",
@@ -412,149 +555,6 @@
       "idioma": "en",
       "etiqueta": "ALZA",
       "razon": "El titular apunta a precios más altos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "10aadc0f0c4d",
-      "titulo": "Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks",
-      "fuente": "OilPrice.com",
-      "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html",
-      "fecha": "2026-12-11T15:36+00:00",
-      "idioma": "en",
-      "etiqueta": "BAJA",
-      "razon": "El titular apunta a precios más bajos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "9ae10b0967e4",
-      "titulo": "Nigeria Is Selling More Oil but Still Pumping Well Short of 2 Million Bpd",
-      "fuente": "OilPrice.com",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Is-Selling-More-Oil-but-Still-Pumping-Well-Short-of-2-Million-Bpd.html",
-      "fecha": "2026-12-11T15:30+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "e916f2b0154b",
-      "titulo": "Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5",
-      "fecha": "2026-12-11T14:36+00:00",
-      "idioma": "en",
-      "etiqueta": "BAJA",
-      "razon": "El titular apunta a precios más bajos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "4b415f02b496",
-      "titulo": "Global diesel outlook remains tight for 2027 despite recent weakening, IEA says",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMkMzTmdDZFdhc0o0VDg3YjZYMXpmSWZ6cWxqSUxaOHRmVXFZQlVzQ3FJSXZDX09hTHJabGtRejVzWTRJem5mUzhJT1RPaUxQX0dwNDNSYjBwRGVKWVEwUWNYY2QwejdIVXlvdXI3SmZzTFRObGlFd0RWZS1SQ2NYUENEUzQ5Y3U1S2FNTVhtSjIwX3FrS0JEbnNMOFdjYlZQX3JOcm9wU0lSR3R3blhjRW4wNTZwT3Brb25wY1lxYUh0ME9m?oc=5",
-      "fecha": "2026-12-11T13:48+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "57336fde2010",
-      "titulo": "IEA Tempers Forecast of 2027 Oil Glut as Supply Dips",
-      "fuente": "OilPrice.com",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Tempers-Forecast-of-2027-Oil-Glut-as-Supply-Dips.html",
-      "fecha": "2026-12-11T13:30+00:00",
-      "idioma": "en",
-      "etiqueta": "BAJA",
-      "razon": "El titular apunta a precios más bajos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "f6195a6460b4",
-      "titulo": "World oil market to see smaller surplus in 2027, IEA says",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR0UycGtKSjY2T0NyQUdxQW5vdnA0TGdrbnl1ZmVFNWpSTEYySjVHUFNGN3ROZ1VjdWRDT21naDg1RFo0cUZvQzFubHpadTcwcno3My1JbVFoeUpVaFFRM0tFSVdiMWwxVU9lVUpNaFl6akNKUTVHTFF6dGhLTUdsOFdqd0FGTnhOR1JzYzk0cXpWb1ZPNGhSY1d4M0pPZHVmZWIxUA?oc=5",
-      "fecha": "2026-12-11T12:43+00:00",
-      "idioma": "en",
-      "etiqueta": "BAJA",
-      "razon": "El titular apunta a precios más bajos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "37e2aa2ece7c",
-      "titulo": "Oil Prices Slide as Recovering Gulf Exports Ease Supply Fears",
-      "fuente": "OilPrice.com",
-      "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-as-Recovering-Gulf-Exports-Ease-Supply-Fears.html",
-      "fecha": "2026-12-11T12:30+00:00",
-      "idioma": "en",
-      "etiqueta": "BAJA",
-      "razon": "El titular apunta a precios más bajos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "2d1fb143de79",
-      "titulo": "Kazakhstan's CPC pipeline to boost oil shipments to 71.5 million tons in 2027, director says",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdHB1NzFQUTNhZXNTbGFYTFFCaGpsNHdCemk3VHFCTWpKeU5WUE5RRU96d3JwTDFMVTJ0bEdmSk9Bel9JVVRwdHZHUXFRVDBRaGF4NGF0blFZOEdpRXM0RmQwdFVWeDNhZEZ6aHZWazNuSFl0VG8tQVMwTEhMWUl2ZzV5azRIaDBwb1BDaVR3bWNjMUtTSnJtQmcyZFZQUGgwRmpvVTRoUkthbWw5NjQtYVZZTE95UmJOVllySnFQZmdJa01FcXpnbkVtdlk?oc=5",
-      "fecha": "2026-12-11T11:27+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "b7d632de715c",
-      "titulo": "Venezuela inflation reductions depend on oil sales, limits on business credit",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdHFQT1BTS21BSEZMLWt6OEJvWnNWbXNYQ3JTRXQxMEtSajVtTS1fd0FJOEVnZ1pSSHJMY09RcWYtaE9hdVZXRUZIa3NNeE9nc3JydUFFN0hrcWc3eDI5ZDNTOTdDUlBIMTVOUFE2SjZJQUZkOWVMeUZkRzc0a2VKd1hkTVBlQXh5LWE1SjFoYmhhc3lRRjRSdmx6OWVrdm9ISmJRcDZVQ3ltbnBCYmNObUN0akNobnB1d2FER2xRNA?oc=5",
-      "fecha": "2026-12-11T11:03+00:00",
-      "idioma": "en",
-      "etiqueta": "BAJA",
-      "razon": "El titular apunta a precios más bajos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "ca3411ce80df",
-      "titulo": "Indian shares log weekly gains as lower crude offsets US rate woes",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNenJOMEd1SU1BVjdJTzAtVWV5RUV3RFhIeFRvQnNCd3JjSmlfcXVIUjZtcm8tTzNsLWR0bnUtbmRqWXpYVzRsUTFtOC1Ia3kxZ19TR203dXZyaTlZeEZYb0ZOaHFqM0lmTnBFRGl6OEpCTlZ3c0tWQmItNGpnMVV0Tm03TEYxcVpCYWtNbi1WWTVGV25peGxzTEhMV2NUdXV3U0VDQWpMMEJpRFpIR3YtQ3FIb1FPb0lQbUF3?oc=5",
-      "fecha": "2026-12-11T10:32+00:00",
-      "idioma": "en",
-      "etiqueta": "BAJA",
-      "razon": "El titular apunta a precios más bajos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "935232822fcf",
-      "titulo": "Indian rupee gains on week as oil prices drop, AI worries draw foreign flows",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVmNpMlM4Nno4bGh4ZFlBYXlLWTdDeU05MHgwSDFuTlRSZTBRblZBdTZ3c0g2X1MtcjJuMm8zVlp0S1ItTXk3NlZTanEyY2ZyN1BUeDAwbEtVWDhwcU5WMURyUHk1cjI0dmV0UWtreXZnRkpFVDdvVm1pVG43VjQxVVR3NHVOSTVnY1RWTUduRmg5MW9VTjlncXYxUlRyTmtQOXY4VDl1aGFFV3YxeG4wR2dTYjNlRDZCeVRkM3VyeW9LR28?oc=5",
-      "fecha": "2026-12-11T10:04+00:00",
-      "idioma": "en",
-      "etiqueta": "BAJA",
-      "razon": "El titular apunta a precios más bajos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "e7ecf60fb347",
-      "titulo": "Sharp decline in China's oil consumption cements last year as demand peak, think tank says",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNekVhdGE1dnNkeUNRVi1FR2dKUHJYR3h6eExENXAtaWJHV2lJLWl2dnJkbWt4Nm5Gd0dkWURZT0VRR0lVTWNVSDY2MlYwQmxUNXdFOWN4ei1XWGJKNVdRUkJSQ3RUSjlKWEhBbUFjMFFyMVFLQXpNT00yX0Jra096TTl4WVdCYVoyaWRaLXlCUEhnZnVrem00RWp4MUtYd0hvSmp4MnpoaF9pUG05RTNUcHVJWk1rVVlzQk4xLVhQV210RWFMTlFQQg?oc=5",
-      "fecha": "2026-12-11T08:25+00:00",
-      "idioma": "en",
-      "etiqueta": "BAJA",
-      "razon": "El titular apunta a precios más bajos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "2e7cf6f68163",
-      "titulo": "Oil Prices Slide as Markets Bet on a Middle East Supply Recovery",
-      "fuente": "OilPrice.com",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-as-Markets-Bet-on-a-Middle-East-Supply-Recovery.html",
-      "fecha": "2026-12-11T06:15+00:00",
-      "idioma": "en",
-      "etiqueta": "BAJA",
-      "razon": "El titular apunta a precios más bajos.",
       "clasificado_por": "reglas"
     }
   ]

@@ -1,27 +1,27 @@
 {
-  "puntaje": -71,
+  "puntaje": -40,
   "tendencia": "baja",
   "veredicto": "Espera, va a bajar",
   "emoji": "🟢",
-  "cambio_estimado_q": -0.9,
-  "cambio_estimado_texto": "El martes baja como Q0.90 el galón.",
+  "cambio_estimado_q": -1.0,
+  "cambio_estimado_texto": "El martes baja como Q1.00 el galón.",
   "componentes": {
-    "gasolina_eeuu": -56.1,
+    "gasolina_eeuu": -60,
     "dolar": 0.2,
-    "noticias": -15
+    "noticias": 20
   },
   "detalle": {
-    "rbob_cambio_7d_pct": -5.61,
+    "rbob_cambio_7d_pct": -6.26,
     "usdgtq_cambio_7d_pct": 0.01,
-    "noticias_alza_7d": 9,
-    "noticias_baja_7d": 12,
-    "rbob_precio": 2.3232,
-    "usdgtq": 7.65,
+    "noticias_alza_7d": 11,
+    "noticias_baja_7d": 6,
+    "rbob_precio": 2.3403,
+    "usdgtq": 7.652,
     "tipo_cambio_usado": 7.663
   },
-  "razon": "Porque la gasolina en Estados Unidos bajó bastante esta semana y las noticias hablan de bajadas.",
+  "razon": "Porque la gasolina en Estados Unidos bajó bastante esta semana y las noticias hablan de subidas.",
   "redactado_por": "plantilla",
-  "actualizado": "2026-12-15T04:40-06:00",
+  "actualizado": "2026-12-15T23:00-06:00",
   "proximo_martes": "2026-12-22",
   "fecha": "2026-12-15"
 }

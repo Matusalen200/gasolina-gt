@@ -505,9 +505,9 @@
   },
   {
     "fecha": "2026-12-15",
-    "puntaje": -71,
+    "puntaje": -40,
     "tendencia": "baja",
     "veredicto": "Espera, va a bajar",
-    "cambio_estimado_q": -0.9
+    "cambio_estimado_q": -1.0
   }
 ]
