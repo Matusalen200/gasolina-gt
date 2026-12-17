@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-17T12:15-06:00",
-  "revisados": 12,
-  "nuevos": 1,
+  "actualizado": "2026-12-17T16:42-06:00",
+  "revisados": 3,
+  "nuevos": 2,
   "ultimo": {
     "superior": {
       "tipo": "promedio",
@@ -1085,10 +1085,35 @@
       "titulo": "Reportan cambio en precios de los combustibles; así amanecieron",
       "extraido_por": "reglas",
       "salto": false
+    },
+    {
+      "t": "2026-12-17T18:49+00:00",
+      "fecha_dato": "2026-12-17",
+      "tipo": "otro",
+      "superior": 28.49,
+      "regular": 25.99,
+      "diesel": 32.99,
+      "fuente": "Prensa Libre",
+      "url": "https://www.prensalibre.com/economia/precios-de-los-combustibles-en-guatemala-hoy-diesel-se-vende-a-q32-99-pero-conflicto-en-oriente-medio-podria-afectar/",
+      "titulo": "Precios de los combustibles en Guatemala: diésel se vende a Q32.99, pero conflicto en Oriente Medio podría afectar",
+      "extraido_por": "reglas",
+      "salto": false
+    },
+    {
+      "t": "2026-12-17T18:49+00:00",
+      "fecha_dato": "2026-12-17",
+      "tipo": "otro",
+      "superior": null,
+      "regular": null,
+      "diesel": 32.99,
+      "fuente": "Google News GT",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZlk1Q2t0Qjk0OFBJNDJjS3ctY2F4VWZoUG9Cc1NkdVl4WC1adl9pakRPSWp4ZlRCTUxja202Z3FIdldIMVFrbGFKSXo3bEF3UGFraHVIdVpVbFgyYjJiQUlNdjJOQko2RVpvMEFCVEVubms1VmVPUFVXSXNjMGQ0ejRIbldmeEVmclU0Sy1MWkVGWlBld0xRTi1WUUlxZDdjNERad3FpbldiMC1ZU0cyYk9tUWEyR2puY0hxT0JlbkhpV1cwTGJCcGxwemZfUEMxVnhtdGJuTl9xcEtQQnRseGlFUlBkS1ZyaUE?oc=5",
+      "titulo": "Precios de los combustibles en Guatemala: diésel se vende a Q32.99, pero conflicto en Oriente Medio podría afectar",
+      "extraido_por": "reglas",
+      "salto": false
     }
   ],
   "sin_precio": [
-    "https://www.lared1061.com/posts/seis-meses-mas-sin-iva-ni-impuesto-de-distribucion-asi-quedo-la-medida-para-los-combustibles",
     "https://www.lared1061.com/posts/allan-rodriguez-acusa-al-oficialismo-de-copiar-iniciativa-sobre-combustibles",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jejR6dHBIOHVZcFFvOEpmTzdfSDBSRUxCWVdzeEFGZHZ4WjNPYnZUT3U1V1VELWlZVzAtMzhucDYzSGNOenVfbjctbVcwb2Y2N1haX0lobVhsa3l5OEI4VDJSVE9CcnpzcUE?oc=5",
     "https://news.google.com/rss/articles/CBMimwJBVV95cUxNRVc1Qk1iSzNSdnQ1UlZJeFJFVWRZazgxbkJaQVBDM0dGUk9SN1V6WkNLWHpMQ0hGTnowQmRjSk5xVk5jY1RKeloyajBkam5UTUh2YjRERGt3dlFMektpNG5kcEMyd3pkbk0xU1V2dGRhUFdHVTVMX1g0UkkzVEk4ajJFQVR0Ujg2RVo4dS0wTFgyV0ZleVVnQlpDTE9HUl9kN011dG1ka0Mwa1RtQW9oNFhjbEZsV2M3d01zRGtRQmhYSTJLdFNPazNTaVA5bDdNSzUzYXREQk4xQnhab1ZoZUZmcE5lUHU5NXRJUk53QjFtbXpUUG1lclE3Zl92NVZEUm5zWmhCMG1idndGRXNybEdCdTFlZ2pMdkdj?oc=5",
@@ -1387,6 +1412,7 @@
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOThIUy1hOE1DRThNV2hxN1Z3TkJ6YkMycndvaEd3NlRlQ25fLTAtRGhnTGh0M0VpOV9nbFJneFFVdmFMQnJVSVhuWi01X3dHcFBFeVJwQ3BwWk9Vcy00b203c0YtN1hVa2lLX2twZUg5M3l1aFN6NTN3amxJTHFhOXNjanZUQ1M3YjJGZTVsZTFCb2tqb2hOUktKWDJjVHl3N2hlamNVZEYzYnZoSmVjT0ZlaVU5RzZ3dUVxVXRqSVFDOWVQS2RESWpzM2pRSlhlQkxF?oc=5",
     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMVlhaVhSdWdqem13ckZ5cndUaXJpSDhuMVUyeHFnUUppeHFGdzhub2RCSWxIS2t6amZlZFBrVkJzRFREMGVhdnJvbFBoOVU0UkZnUVVudlFGTURpY0JqMlYzd3hGc0dncWR0Rk1tS0hqOVJ2X3JJTkdSZzlGaGs4T2hpRF9aN2d5cE4zTnViV0MwLVRjVmc5ak5YQnEtMWFjRk5iVnQyNzlqWkpzNFE1aWMyeVAzRFlfTC02Z19fRXlZLVJLWWFKNFNFVlNSOF9WMmFVUkNLODhyR21M0gH3AUFVX3lxTFA3SXl2R2FUY2dLYVdyMXlmNTRtOXpRcUlDdkRpNmJOUUlDSGE4dTBQQzE0ZzRvaklXb1RNRzV1dTJKdVhBa2dtSnBGemJfbS1XaGN1dDdua242OGppcU4wSU5jeGI3UkFxZ1hCckJwMXpCbGJqbDRhaHhvbFRDcGp0MzhSLTZXQXZiaFM4cXREYlc5WWNCZ2gtaGlMS1E4MVpSX0FFMHppZ083dzRMMzJVdzVpMFpGMVVDYmxOM2VCdHpBZnVTdzJPdFJ3OXRRU3lZeHYzemJsMmlwT2I2dklNc3MzVEFSc09hZlg4NUdUQV9YenFydTg?oc=5",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ0VDQnI5XzgyVUZOekpCaUpDQllEOHA0aEVEVGF5VlMxODU4RzJIY05EalRpbnFiYVpYc1VTZHpfZUhpekVGLWU4YmtpeEc2ajBvZzlicWluLTE3Q21ncXpKdEdPR2lfTzNuaGZZbXVPOFpIZTh4cnpfc1JocmJBS2hxT2pLdGw3RTBoNTJMalJvMmFEUWxzYnFJNmZCUG9vLW0tRk5Eaw?oc=5",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUUVSQ1FTSzhLUXA1U2ZpLTB6WDFheVNaQ0xvampLWWJUZ2didURpaHNZQk81Y2JoNGlKX0w0TFd5emFkS19xVmN1c19UUTBIZmhuaERHOFk1RmJuaU90ZjVGUGZUX0owV2p0SDd5elRtbEFDNUJnUDktaEN1RnozNnBuWDV3bDRX?oc=5"
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUUVSQ1FTSzhLUXA1U2ZpLTB6WDFheVNaQ0xvampLWWJUZ2didURpaHNZQk81Y2JoNGlKX0w0TFd5emFkS19xVmN1c19UUTBIZmhuaERHOFk1RmJuaU90ZjVGUGZUX0owV2p0SDd5elRtbEFDNUJnUDktaEN1RnozNnBuWDV3bDRX?oc=5",
+    "https://news.google.com/rss/articles/CBMiggJBVV95cUxPdVF6bFNNVmI5TS1QLVRTT254cEdCUWJIOV9JNVFjbTF2MzI4WXRUX0ljNGUtTXQ0aC11OUdtOHdxNk5naUpYTHduUElvY2MxTGxiSkJRSW42Szd4Z1JjbU5mMFQ4cWp4enNhYl9ycHFZYlRfYk9YTHVod0h5VDFhRVNtR3dyYkVUMWJuZ25wcTV2dFo5MmxvS1E5eDFKN3U4MzhYZjJESHRaQS1RcVlVczR4cXRtQTE5UUFyNjN1UnhsWVg5TkJIblotdVlWYWVaQkU2VXAwSWdvbVRtNzBGQTNxRDNSUllTYmVTUGpCTTBxbnVlaUtqbjdEcE1oZC1UWnc?oc=5"
   ]
 }

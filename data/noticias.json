@@ -1,12 +1,56 @@
 {
-  "actualizado": "2026-12-17T18:15+00:00",
+  "actualizado": "2026-12-17T22:42+00:00",
   "nuevas": 40,
   "balance_7d": {
     "ALZA": 15,
-    "BAJA": 9,
-    "NEUTRAL": 26
+    "BAJA": 10,
+    "NEUTRAL": 25
   },
   "noticias": [
+    {
+      "id": "eb2f2ec6d72d",
+      "titulo": "Asia Set to Drive Coal Consumption to Record High in 2027",
+      "fuente": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Coal/Asia-Set-to-Drive-Coal-Consumption-to-Record-High-in-2027.html",
+      "fecha": "2026-12-17T21:00+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "5783eb4aec33",
+      "titulo": "Russia’s Refineries Run at Half Capacity as Fuel Shortages Deepen",
+      "fuente": "OilPrice.com",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Refineries-Run-at-Half-Capacity-as-Fuel-Shortages-Deepen.html",
+      "fecha": "2026-12-17T20:00+00:00",
+      "idioma": "en",
+      "etiqueta": "ALZA",
+      "razon": "El titular apunta a precios más altos.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "54fa5c675799",
+      "titulo": "Precios de los combustibles en Guatemala: diésel se vende a Q32.99, pero conflicto en Oriente Medio podría afectar",
+      "fuente": "Prensa Libre",
+      "url": "https://www.prensalibre.com/economia/precios-de-los-combustibles-en-guatemala-hoy-diesel-se-vende-a-q32-99-pero-conflicto-en-oriente-medio-podria-afectar/",
+      "fecha": "2026-12-17T18:49+00:00",
+      "idioma": "es",
+      "etiqueta": "BAJA",
+      "razon": "El titular apunta a precios más bajos.",
+      "clasificado_por": "reglas"
+    },
+    {
+      "id": "5a66f0b443ee",
+      "titulo": "EXCLUSIVE: Russian oil refining remains at post-Soviet lows, sources say",
+      "fuente": "Reuters (vía Google News)",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZFBDZHBKLUtoZGZNX0N1aXZkZFNnemFQbW1pVGlFcVBBMUNTWXl4a1RVN3hsTUtPanRQZ1F2SzBwbi10ZmJ1TWs0U1R0QVhZRmNhYlZ5M1M3N2JWSDdtUkpMaGtaUDFUbTB2dDlxZ0hLQzNoT3h1MmptX2dpbzVvRDlEaF9tTTNmQmgzbFY3LWdGaFVjTkZCbEVKdkowa09mUG1iUGtVaGIyZGRzR1E?oc=5",
+      "fecha": "2026-12-17T17:53+00:00",
+      "idioma": "en",
+      "etiqueta": "NEUTRAL",
+      "razon": "Sin efecto claro en el precio local.",
+      "clasificado_por": "reglas"
+    },
     {
       "id": "40a03bce15c4",
       "titulo": "EU Targets 735 Shadow Fleet Vessels in New Russia Sanctions Package",
@@ -508,50 +552,6 @@
       "fuente": "Reuters (vía Google News)",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd3hNRTZXR3c3MXMxMC1kek9laFZTd21JcUgzdVg5Q245cXJXYU1pWnZDY1hXTVJHQUwtSW4xR1poQWU3WE45c3U0bmUwdmQwLWQzZWp3alpYbWVmc0hVVlJWcWdjM2gwQlluMlcxTEVkQ3kwd3hpN254aWh4ZUpwdEI0N1gzT2FCbkZmMDMzSVdWZE9ST002VU9vS1NpOXA5M1RJWW1uS3N0OWlLZjd6MjNSNTE2bEhyZkR3a0dxMUZiaVU?oc=5",
       "fecha": "2026-12-15T15:02+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "7d0851a41c35",
-      "titulo": "Egypt's electric motorbike market boosted by fuel price hikes",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcnhCdWVxMnBhamVCQm1ncC1waVVzelFJUW5CclBscTh1SjZKZlVxcmM0dEM1V3FPei1DT1JkVXE2S09rLTM3M0FUYlRsTFg3QTFKcENpdEZxZ3VuZXJwUGdBOWxqdElGZFd6d09wU1FBMkU5eG5adzNFeU1wcUZqRllVbWdfczJkQjZtVmtsTXBUSEpjQ00tRXpkaHcyeEItTmhhSmllT0FTZVYwQlE?oc=5",
-      "fecha": "2026-12-15T12:54+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "111cb2be9732",
-      "titulo": "OPEC+ to set output quotas when security issues resolved, Saudi Arabia says",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOckFNWVJHZ0toZFNDbE54NjZVNy0wYkwtemFYZFdMNjNkQVZNdUlqOElZX0kwaHJCOExpNmQ4S0d1QXJtYUg3M2lrYTJLVG50T2RWOHJRN2wwb3FqTldaSEdMY1FDR2Y0eGFocWUwM0hiZEZhb3RiMjUtb1QtMW9aMnV1eFphRFZVek1Gb3Z0THJOV2l2QndsSGFKNENBUkZuZ2g3Zi02VWY3QmhOdjRMWDItWW5ERHV6X251TzE0SQ?oc=5",
-      "fecha": "2026-12-15T10:40+00:00",
-      "idioma": "en",
-      "etiqueta": "NEUTRAL",
-      "razon": "Sin efecto claro en el precio local.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "d08859d2c3e1",
-      "titulo": "Oil Tankers Return to Hormuz Transfer Hubs Despite Mounting Risks",
-      "fuente": "OilPrice.com",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Tankers-Return-to-Hormuz-Transfer-Hubs-Despite-Mounting-Risks.html",
-      "fecha": "2026-12-15T09:45+00:00",
-      "idioma": "en",
-      "etiqueta": "ALZA",
-      "razon": "El titular apunta a precios más altos.",
-      "clasificado_por": "reglas"
-    },
-    {
-      "id": "86e5e94c01ad",
-      "titulo": "Oil little changed on surplus concerns, even as Saudi Arabia cuts output",
-      "fuente": "Reuters (vía Google News)",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5",
-      "fecha": "2026-12-15T07:58+00:00",
       "idioma": "en",
       "etiqueta": "NEUTRAL",
       "razon": "Sin efecto claro en el precio local.",

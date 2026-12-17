@@ -519,9 +519,9 @@
   },
   {
     "fecha": "2026-12-17",
-    "puntaje": 10,
-    "tendencia": "estable",
-    "veredicto": "Sin apuro",
-    "cambio_estimado_q": -0.2
+    "puntaje": 16,
+    "tendencia": "alza",
+    "veredicto": "Llena HOY",
+    "cambio_estimado_q": -0.05
   }
 ]
