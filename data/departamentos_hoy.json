@@ -3,8 +3,7 @@
   "fecha": "2026-12-17",
   "base": {
     "superior": 28.49,
-    "regular": 25.99,
-    "diesel": 32.99
+    "regular": 25.99
   },
   "base_fuente": "TV Azteca Guatemala",
   "tabla_oficial_fecha": "2026-01-19",
@@ -14,9 +13,7 @@
     "superior": 28.49,
     "superior_diferencia": 0.0,
     "regular": 25.99,
-    "regular_diferencia": 0.0,
-    "diesel": 32.99,
-    "diesel_diferencia": 0.0
+    "regular_diferencia": 0.0
   },
   "mas_caro": {
     "cabecera": "Flores",
@@ -24,9 +21,7 @@
     "superior": 29.78,
     "superior_diferencia": 1.29,
     "regular": 27.28,
-    "regular_diferencia": 1.29,
-    "diesel": 34.28,
-    "diesel_diferencia": 1.29
+    "regular_diferencia": 1.29
   },
   "departamentos": [
     {
@@ -35,9 +30,7 @@
       "superior": 28.49,
       "superior_diferencia": 0.0,
       "regular": 25.99,
-      "regular_diferencia": 0.0,
-      "diesel": 32.99,
-      "diesel_diferencia": 0.0
+      "regular_diferencia": 0.0
     },
     {
       "cabecera": "Escuintla",
@@ -45,9 +38,7 @@
       "superior": 28.49,
       "superior_diferencia": 0.0,
       "regular": 25.99,
-      "regular_diferencia": 0.0,
-      "diesel": 32.99,
-      "diesel_diferencia": 0.0
+      "regular_diferencia": 0.0
     },
     {
       "cabecera": "Puerto Barrios",
@@ -55,9 +46,7 @@
       "superior": 28.49,
       "superior_diferencia": 0.0,
       "regular": 25.99,
-      "regular_diferencia": 0.0,
-      "diesel": 32.99,
-      "diesel_diferencia": 0.0
+      "regular_diferencia": 0.0
     },
     {
       "cabecera": "Chimaltenango",
@@ -65,9 +54,7 @@
       "superior": 28.51,
       "superior_diferencia": 0.02,
       "regular": 26.01,
-      "regular_diferencia": 0.02,
-      "diesel": 33.01,
-      "diesel_diferencia": 0.02
+      "regular_diferencia": 0.02
     },
     {
       "cabecera": "Antigua Guatemala",
@@ -75,9 +62,7 @@
       "superior": 28.52,
       "superior_diferencia": 0.03,
       "regular": 26.02,
-      "regular_diferencia": 0.03,
-      "diesel": 33.02,
-      "diesel_diferencia": 0.03
+      "regular_diferencia": 0.03
     },
     {
       "cabecera": "Mazatenango",
@@ -85,9 +70,7 @@
       "superior": 28.67,
       "superior_diferencia": 0.18,
       "regular": 26.17,
-      "regular_diferencia": 0.18,
-      "diesel": 33.17,
-      "diesel_diferencia": 0.18
+      "regular_diferencia": 0.18
     },
     {
       "cabecera": "Sololá",
@@ -95,9 +78,7 @@
       "superior": 28.73,
       "superior_diferencia": 0.24,
       "regular": 26.23,
-      "regular_diferencia": 0.24,
-      "diesel": 33.23,
-      "diesel_diferencia": 0.24
+      "regular_diferencia": 0.24
     },
     {
       "cabecera": "Retalhuleu",
@@ -105,9 +86,7 @@
       "superior": 28.74,
       "superior_diferencia": 0.25,
       "regular": 26.24,
-      "regular_diferencia": 0.25,
-      "diesel": 33.23,
-      "diesel_diferencia": 0.24
+      "regular_diferencia": 0.25
     },
     {
       "cabecera": "Cuilapa",
@@ -115,9 +94,7 @@
       "superior": 28.74,
       "superior_diferencia": 0.25,
       "regular": 26.24,
-      "regular_diferencia": 0.25,
-      "diesel": 33.24,
-      "diesel_diferencia": 0.25
+      "regular_diferencia": 0.25
     },
     {
       "cabecera": "Guastatoya",
@@ -125,9 +102,7 @@
       "superior": 28.78,
       "superior_diferencia": 0.29,
       "regular": 26.28,
-      "regular_diferencia": 0.29,
-      "diesel": 33.28,
-      "diesel_diferencia": 0.29
+      "regular_diferencia": 0.29
     },
     {
       "cabecera": "Santa Cruz del Quiché",
@@ -135,9 +110,7 @@
       "superior": 28.8,
       "superior_diferencia": 0.31,
       "regular": 26.3,
-      "regular_diferencia": 0.31,
-      "diesel": 33.3,
-      "diesel_diferencia": 0.31
+      "regular_diferencia": 0.31
     },
     {
       "cabecera": "Jalapa",
@@ -145,9 +118,7 @@
       "superior": 28.8,
       "superior_diferencia": 0.31,
       "regular": 26.3,
-      "regular_diferencia": 0.31,
-      "diesel": 33.3,
-      "diesel_diferencia": 0.31
+      "regular_diferencia": 0.31
     },
     {
       "cabecera": "Jutiapa",
@@ -155,9 +126,7 @@
       "superior": 28.81,
       "superior_diferencia": 0.32,
       "regular": 26.31,
-      "regular_diferencia": 0.32,
-      "diesel": 33.31,
-      "diesel_diferencia": 0.32
+      "regular_diferencia": 0.32
     },
     {
       "cabecera": "Quetzaltenango",
@@ -165,9 +134,7 @@
       "superior": 28.83,
       "superior_diferencia": 0.34,
       "regular": 26.33,
-      "regular_diferencia": 0.34,
-      "diesel": 33.33,
-      "diesel_diferencia": 0.34
+      "regular_diferencia": 0.34
     },
     {
       "cabecera": "Totonicapán",
@@ -175,9 +142,7 @@
       "superior": 28.86,
       "superior_diferencia": 0.37,
       "regular": 26.36,
-      "regular_diferencia": 0.37,
-      "diesel": 33.36,
-      "diesel_diferencia": 0.37
+      "regular_diferencia": 0.37
     },
     {
       "cabecera": "San Marcos",
@@ -185,9 +150,7 @@
       "superior": 28.92,
       "superior_diferencia": 0.43,
       "regular": 26.42,
-      "regular_diferencia": 0.43,
-      "diesel": 33.42,
-      "diesel_diferencia": 0.43
+      "regular_diferencia": 0.43
     },
     {
       "cabecera": "Salamá",
@@ -195,9 +158,7 @@
       "superior": 28.93,
       "superior_diferencia": 0.44,
       "regular": 26.43,
-      "regular_diferencia": 0.44,
-      "diesel": 33.43,
-      "diesel_diferencia": 0.44
+      "regular_diferencia": 0.44
     },
     {
       "cabecera": "Zacapa",
@@ -205,9 +166,7 @@
       "superior": 28.93,
       "superior_diferencia": 0.44,
       "regular": 26.43,
-      "regular_diferencia": 0.44,
-      "diesel": 33.43,
-      "diesel_diferencia": 0.44
+      "regular_diferencia": 0.44
     },
     {
       "cabecera": "Chiquimula",
@@ -215,9 +174,7 @@
       "superior": 28.98,
       "superior_diferencia": 0.49,
       "regular": 26.47,
-      "regular_diferencia": 0.48,
-      "diesel": 33.47,
-      "diesel_diferencia": 0.48
+      "regular_diferencia": 0.48
     },
     {
       "cabecera": "Huehuetenango",
@@ -225,9 +182,7 @@
       "superior": 29.27,
       "superior_diferencia": 0.78,
       "regular": 26.77,
-      "regular_diferencia": 0.78,
-      "diesel": 33.77,
-      "diesel_diferencia": 0.78
+      "regular_diferencia": 0.78
     },
     {
       "cabecera": "Cobán",
@@ -235,9 +190,7 @@
       "superior": 29.34,
       "superior_diferencia": 0.85,
       "regular": 26.84,
-      "regular_diferencia": 0.85,
-      "diesel": 33.84,
-      "diesel_diferencia": 0.85
+      "regular_diferencia": 0.85
     },
     {
       "cabecera": "Flores",
@@ -245,10 +198,8 @@
       "superior": 29.78,
       "superior_diferencia": 1.29,
       "regular": 27.28,
-      "regular_diferencia": 1.29,
-      "diesel": 34.28,
-      "diesel_diferencia": 1.29
+      "regular_diferencia": 1.29
     }
   ],
-  "actualizado": "2026-12-19T11:33-06:00"
+  "actualizado": "2026-12-20T11:42-06:00"
 }

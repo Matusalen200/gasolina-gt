@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-19T11:33-06:00",
-  "revisados": 3,
-  "nuevos": 0,
+  "actualizado": "2026-12-20T11:42-06:00",
+  "revisados": 9,
+  "nuevos": 1,
   "ultimo": {
     "superior": {
       "tipo": "promedio",
@@ -38,21 +38,21 @@
       "fecha": "2026-12-17"
     },
     "diesel": {
-      "tipo": "promedio",
-      "valor": 32.99,
-      "t": "2026-12-17T11:54+00:00",
-      "fuente": "TV Azteca Guatemala",
-      "url": "https://tvaztecaguate.com/nacionales/2026/12/17/reportan-cambio-en-precios-de-los-combustibles-asi-amanecieron/",
+      "tipo": "otro",
+      "valor": 17.27,
+      "t": "2026-12-19T19:31+00:00",
+      "fuente": "Google News GT",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdTNCNHFXN3cwWVpveUF5UktMMnBBRklhWS1qY1FhbUVQWnMyaDZTakdRS05KdzJ2QVE0ZWZ6V3E0Z3N0QU41NDQ4ZjY3VXFDYkpubFZnRDR2SzZpZmp4OEpZY1R1ckFPdkhla3pCOW9aRUgyalhYa01IS3V5ZEtjTzNaYjZxaEp0RWMteG5fQjVMUDhNMmpYUE9OWENCLWl1eDBGZ2hRZzItVzJQbGk5bjNlUEUwR1YtdWJjNlhYc3ItZE0yZXd3R282VlR6TmVLbDh2N3Blam5FWTBRZXc?oc=5",
       "n": 1,
       "fuentes": [
-        "TV Azteca Guatemala"
+        "Google News GT"
       ],
       "apoyos": 1,
       "nivel": "sin confirmar",
       "discrepan": [],
       "confirmado": false,
-      "respaldo": "⚠ Lo dice una sola fuente (TV Azteca Guatemala)",
-      "fecha": "2026-12-17"
+      "respaldo": "⚠ Lo dice una sola fuente (Google News GT)",
+      "fecha": "2026-12-19"
     }
   },
   "cambio_dia": {
@@ -67,9 +67,9 @@
       "pct": 0.0
     },
     "diesel": {
-      "vs_fecha": "2026-12-15",
-      "q": -1.44,
-      "pct": -4.2
+      "vs_fecha": "2026-12-17",
+      "q": -15.72,
+      "pct": -47.7
     }
   },
   "diario": [
@@ -296,6 +296,10 @@
       "superior": 28.49,
       "regular": 25.99,
       "diesel": 32.99
+    },
+    {
+      "fecha": "2026-12-19",
+      "diesel": 17.27
     }
   ],
   "tope": null,
@@ -1111,17 +1115,22 @@
       "titulo": "Precios de los combustibles en Guatemala: diésel se vende a Q32.99, pero conflicto en Oriente Medio podría afectar",
       "extraido_por": "reglas",
       "salto": false
+    },
+    {
+      "t": "2026-12-19T19:31+00:00",
+      "fecha_dato": "2026-12-19",
+      "tipo": "otro",
+      "superior": null,
+      "regular": null,
+      "diesel": 17.27,
+      "fuente": "Google News GT",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdTNCNHFXN3cwWVpveUF5UktMMnBBRklhWS1qY1FhbUVQWnMyaDZTakdRS05KdzJ2QVE0ZWZ6V3E0Z3N0QU41NDQ4ZjY3VXFDYkpubFZnRDR2SzZpZmp4OEpZY1R1ckFPdkhla3pCOW9aRUgyalhYa01IS3V5ZEtjTzNaYjZxaEp0RWMteG5fQjVMUDhNMmpYUE9OWENCLWl1eDBGZ2hRZzItVzJQbGk5bjNlUEUwR1YtdWJjNlhYc3ItZE0yZXd3R282VlR6TmVLbDh2N3Blam5FWTBRZXc?oc=5",
+      "titulo": "Gasolinas y diésel en Guatemala acumulan rebajas de hasta Q17.27 por galón tras la exoneración de impuestos",
+      "extraido_por": "reglas",
+      "salto": true
     }
   ],
   "sin_precio": [
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWV92UjlSaTkxQ0wwNDF2cVhYYjg4MWx4eWd5SHhLaHNrMWFCakNkWlp5RFdPSmxEU2pZbVhpMnZkZmZkZEZSNUtnU2E5OWJuMGNfajNhQlNYajVEUWZQZWxoU180bWxfeWlBdlJBeFJCZEM3SnQ4Mkg0bldpd1FFRUoxNzlpRUlDT1o4UFNheERkZXJ3Y1E?oc=5",
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUWdCY1NqVXljdTcyMXFHdG1pQ0UtVmdoelI1WGFJM0t4blFNaHpMMHRiNnQwOHExU2R3ODdhUlZlVVlndzVxbUN4SVZjX24zZlpIa2tneWZreUVEUC0wa05BQjBhWVgyamZOeXcwV1V2cHY1RzJjazVSaWhKbUR5RGkyR3JXTmZvazJvLTNGWDBGSEZrUTdRcGZERzFQb2V5VkhhY29vMDdtblJpbEtiSlhHcjVQTEdjV1VwU0kwU3dJTlRuOW1tZWRwOA?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGlBN01pVFV5d2hoSV9EZmxRZFRZbVM0d1ZsX01uVDVrN1ZmTnhXZ1RfRGpPeVYtcGhyU3ZZdDBUSmNoa0phRS1tclE4VUZ2R2xscW1UOGxqbW5UNU50VDFkaDBqVkJLTkFVUzJ2THA3cldPR1RjeEk3Z0lmU2Z5UFd4aEFCVWMyaUhmbTNNOWNIRGJGN2FvbVhlSjRqclItVUlIUQ?oc=5",
-    "https://www.prensalibre.com/economia/guatemala-amplia-exencion-de-impuestos-a-gasolinas-y-diesel-hasta-junio-del-2027-costo-fiscal-llegaria-a-q10-mil-300-millones/",
-    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORmhjdW5DNV9scDUwTmgydHRhZV9KNnd4SEVyYVNubldBeDJlWTVxRF85RGhlbDRGNU5PRk83ZWJFUXZLYWczUVQyM3hzUEJGVEl4WDhRNHVWRU9SSG5zUDhOZ2lBbHQxczlDX203aGV3TC16cXlMZzV2bERXLUxkTm9KSEFKZklGZnQ0QUUyYk9qN3ZVckpkOVpsU0ExTm5kNGJiWjFaOVhuWkJSc1ZybWdTOVhMNnRaYm53emx0cVlrUWtDdjNoN0FpaHhQZndmOVJ3cVc3OFl4VHZ4ZENZeVBJZVBGYVUyeWJuUjk3OVJkbkNZNXc?oc=5",
-    "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNd0pvZTJTZGNRVjk4R3pQZDQwNFNpNkw5OHlwRE1ob2ZaYWxoaGFhQUJmMFNyUmYzcTh1N3BGVy1EZzJEQ1psLW1xWFpNajN2OWRfVTdQWFVvSU1TX0tuX1hkanlqTl9zc2l1WWFQbHBab3lBUHl6Yy1hSXFPTll1SmF6bWhrZC0zSHFOQl9FWXpoRGhhZGM5TTNmeHpINUNrenFxME9uWTVja3Exd1ZxZU8zMHV2RDYzdW1MZUZYa2JFbjRsdk5nNk5HNjFZVVdOOEFKVldKQTRZSDFOY0hCQzZXeS1FVURNMzNpRTM1NDFSNGN0?oc=5",
-    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaGJuelNXUVNlSk1Ibk1DblNNZVctcmpIWDlHdUluZ2VteDRKOWxBa21uWjl1TTdrQlRXTElHcHBmYS10MkN5cUJvMFVCaFJpWU1CclJIV0Z2VERsSWNSNmw2eHpkSkg2UTlKOXlma0oyczZYRVFFamdLNG5WQXVJTW9FVUFfTHhhZjQtVWRtcVgtQlQ0QTJXSm5QdjVtTWdDclI4NmNPNkJfcGlnSVNTa0RMWm4tbk5XRlRmMUpXdWtobFNIMFBuc3V6cmY5TC1yQ0d6R18wcHNQQQ?oc=5",
-    "https://tvaztecaguate.com/departamentales/2026/11/19/pipa-con-combustible-vuelca-en-la-ruta-interamericana/",
     "https://www.lared1061.com/posts/extorsiones-mantienen-bajo-temor-a-trabajadores-del-transporte-extraurbano",
     "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORVRsMU1xTmJaRXZPYll5Zm9KTWhLeWIxcEo3elpUU3NqNU90MEhBMzRpX1N1cFQyVWJDU0Ric1NfQXcxTzVyTDNvNVN3NFN5d3EyUHk0c09pSVZBcUQtX28zSEcwbjg1Y0N5T3NJdU1kYnVhaFVzZ21hS2pZdlp2cFIxWmhhUlFNN2hxcVFUWUkzY05HWXdSaERtT1hBTlZWR3p2d296QWhMWUFhREQ0UlA5ZjhpbG5faVdFdG5fZklNMnlRSFZWbnlLTS1reUxVM0N4M1ZtUlJJSGxuNmc?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcVBlYnpja1pMLWVhRE9CblZrSXJoWVlUa3FlT3JzTG1wS1dNN1hnMERmc0FKdWFyeEhzdV94cngxZkRaMWMtWXlKV3BsNHI5Z29mTkFBclo0em1lbmRpUFQzQUdRaUxYa2JxNkJGMl9xQktsSHh2bVR1cy02UjZqejZMTGNhVmFFelh0bmNublUwOWRfR3Rab1hxdw?oc=5",
@@ -1413,6 +1422,14 @@
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb0RVLVM0WkIxZzM3eTBoQS1FcUgwU2Z3M2tjcEFIZXFXeDlZMjRSZHdQbi1rdUVWM29EckRucWVEUEJwTWFMUTJVY3ZOSmtReFdNS09UVVNod3FhamtjS2U3MGtwdjJvejhoVlNpaUVYeWNsaU5RVmhVNXVTNUZjRFgtY1Bwbk5S?oc=5",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUWV3TElNOWs1WThrdGdIOFI0QUdGWUdlU3ZvdTdpSlRjVHVsdU9qSVFfWGxWWm9oZkhoWGFITExvRTVkRFBXMVdpaEZMUzFZZWV1RUlJZmxtUjVCX3JYNFpzNW1yd1lYNFZ6bDFvZUQ3Y0hBVy1XZjQzUFVlbW9yY3I3NTJURGVyR2hzUThMMGc4SkJLY1lsbFdxX01KX0VqLUV2c3M0eFFyRHFRNjRjdjl3?oc=5",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWxpMmdOYUFwTFRGSndlWnFyTzZYYzhQMXg1SkJuVFByZmREX19nRXh4RUxUTjhGQ2V0ODBIN2VkbUdhUkxacDRqVU1UR0Qza29UbVlYdDNkQkpEMnRiWG5EWnZqRDhiVy1QR3gzSUdSUTlIa3lhWkMza2NKc21YcnZpZ2dmc2hVM0I0MW5tZHNDRmVmV0paNUFhakQ3Z3lTQzZPQnhWWjJaUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPY3pHWVI1RHR2ejFhZ1pXcGR0c2xyeFhLN3FkOWpnNk1zZFA1eEl0WURKNkVOckRpbkxoS1JwczlHbTN6SHNsVEV6RldqcG1IVnBXeDBxWFRtb1J0NE1WNWVVMmJQd0JMYkVBMGVhUk5tNHRKUmR0djdnUi14WmpiNEU1dG9pdUlZUTlIWDhPenkxQk84aXRsLVFDNkkwVjNEOXZWcW1iczJTUXRjNXVTVWl4c0ZXZExNdlVvWVQ5YnpGTE43dWl3N0FzbDBEcFR2THBrRA?oc=5"
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPY3pHWVI1RHR2ejFhZ1pXcGR0c2xyeFhLN3FkOWpnNk1zZFA1eEl0WURKNkVOckRpbkxoS1JwczlHbTN6SHNsVEV6RldqcG1IVnBXeDBxWFRtb1J0NE1WNWVVMmJQd0JMYkVBMGVhUk5tNHRKUmR0djdnUi14WmpiNEU1dG9pdUlZUTlIWDhPenkxQk84aXRsLVFDNkkwVjNEOXZWcW1iczJTUXRjNXVTVWl4c0ZXZExNdlVvWVQ5YnpGTE43dWl3N0FzbDBEcFR2THBrRA?oc=5",
+    "https://www.prensalibre.com/economia/gasolinas-y-diesel-en-guatemala-acumulan-rebajas-de-hasta-q17-27-por-galon-tras-la-exoneracion-de-impuestos/",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb19INGd5MzlSaWpEQTVBUGRoVUttOVBWc3RfTFB6NDhlcFhJaEMtaFg1Z1lUaVhXTTJFM3JBMHhreXZfYVZsTy00b0kzZ0hKc21odkRrMXAwQ1E5aFJFMERfMUNuQmZwOC1GMXE4bTIzblJkLTF1dThFUFNpRmQtVjRzaXNQa0Raa3kwQzgxaXI1V0FfellCX3ZSVkY3blE4WXdNQXloUlBCQmt5ZDNBam5vZjQ?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHdHUDNHdWZkUkZaMGx4SDh5ZDFBWUpRcFEtQXFKSXh6cXhlY3puQklxOW9tTlB4bmdRd0J5akVfY2ZhR0dXM0FsTGt6SDBwV0RPZXhmUXN2RUpSTFVTUDdtNTRxazhIQnVuQmIyY2lKbEMwY1lnTFg0VFR4MkJCYjFyUEEwaGVQYmVGcU1aZ2Y5anFpcVhrZ1dBS3dGS1F2NFhMOTMwMEh4OUJEblQzWEFSYnFZb0hLeVNjNA?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLTRaQ1pyZWZMX1RJNXN2ekFhZS1xdl9QV2xTWEZoYTlWek9IamI2d1VlSkJUQWM2MnJ4a3NMckloM1RiV1VsRWJiNXhWYUZ5cTR3RlI2VlRPS2ZxelRlRjlwSHV6UUpZcVVlYy1xMVluczZEMk5PaTZlYUxDU2w3X3A5UjRlcVNQX1FJaHJMS2s5QUd3V3p6dEd0ZVRMUmlvZlJR?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSnk5eEdDcFhhSC1pSFlUTE0xZnZpY2FNN1BLMkZxX29lY293ZTNhZzhkTlhwMXVJMXktR2JlbkdORTU4WmdMSGRoaTVNVUhPeWxrTmZyNTlKLTBTdVNhQ2hnOGRoVjltTUw4S0ZfUG44ZmxCRENNaFBlNUxuVldmXzhTeU5aa2ZzTXc1eVNHMHk1R3FMcDZMRk5LaFZBMGpfcFEzUkhRUHJpMHlMNnptckxCc3Y1Y3dLVjV4bnhHcC1FSFVBdVUtQjNB?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VazVWX2g0ajRzbTlUdlp3NlBVaDJtZ1VaREktbFM5RE1VWi1aXzJyMkc2Sk96TmowUWhCMG1XcDJGb2JBeXpPMUkzbXRpUWtBUGRnZXhPTHYwYjlEYjVxX1o0ZEdzUC1mcElOSGN3?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tTEpySjZJSENhQW5tTlY3Q2dHZWs2LTJKRWo0TDZPdS04bVRSSFJCMXcwT2w0YXpfblRodkoxVVBTcW9UekpmN09JQ0dsczJYLXdXbkJWamY5MDM1cGNlVklNbmc0OTczZWpIYU95ZFU4TXctSTJ2NVlPcw?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LRnl0YkJfclpuZEJTb3dXSWlqdk5nbVJSRWxoMWZBMndOcXI3a21jVzVMc3UtUlBkUHBNR0hwdUlyMzlMWV8xNTc1cmxMamVfbWVQSkdOa2pFQdIBX0FVX3lxTE5zTzdlTkZWNWlhS2ludjFxajJ3a2plRGp3QWxaTmhuWXNZYnlDZlozaDJaZ3QzRmc3bE1LSUV6VDk0U1dIVU15MGJnWEpNdHJFY2ZXQW1QSXhJclZzZEtr?oc=5"
   ]
 }
